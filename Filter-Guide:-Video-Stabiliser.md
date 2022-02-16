@@ -29,6 +29,8 @@ Every frame, the video stabiliser analyses the change in scenery to estimate the
     * **Tracking Markers**: Shows the tracking markers used for camera motion estimation. Looks cool and useful for debugging problems.
 
 ### Best Practices
-Not all streaming environments are suitable for stabilisation. For camera motion estimation to be accurate, the video must primarily consist of detailed scenery whose motion within the video is the direct result of camera movement. Visually large mirrors, objects, vehicles, animals, and people which move independently of the camera can confuse the filter; leading to undesirable jerky motion. Stabilising the camera is equivalent to stabilising the scenery, so you want the scenery to dominate the content of the stream. One should note that objects moving in synchrony with the camera will become unstabilised after the camera motion is smoothed. This effect is most noticeable on the streamer's head, face and shadow when the camera is shoulder mounted.  
+Not all streaming environments are suitable for stabilisation. For camera motion estimation to be accurate, the video must primarily consist of detailed scenery whose motion within the video is the direct result of camera movement. Visually large mirrors, objects, vehicles, animals, and people which move independently of the camera can confuse the filter; leading to undesirable jerky motion. **As a rule of thumb, stabilising the camera is equivalent to stabilising the scenery, so you want the scenery to dominate the content of the stream.** 
+
+One should note that objects moving in synchrony with the camera will become unstabilised after the camera motion is smoothed. This effect is most noticeable on the streamer's head, face and shadow when the camera is shoulder mounted.  
 
 
