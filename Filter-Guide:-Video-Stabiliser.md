@@ -25,7 +25,7 @@ Every frame, the video stabiliser analyses the change in scenery to estimate the
 
 * **Test Mode**: Aids in testing by drawing the following information to the screen:
     * **Frame Time**: The amount of time required to stabilise a single frame on your computer. To avoid stream lag, this number should be well below 16ms for a 60FPS stream and 33ms for a 30FPS stream. 
-    * **Crop Rectangle**: Indicates the resulting visible region after applying the specified **crop**.
+    * **Crop Rectangle**: Indicates the resulting visible region after applying the specified crop.
     * **Tracking Markers**: Shows the tracking markers used for camera motion estimation. Looks cool and useful for debugging problems.
 
 ### Best Practices
