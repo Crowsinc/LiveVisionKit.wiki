@@ -2,7 +2,8 @@
 
 ### Getting Started
 * [Installation](https://github.com/Crowsinc/LiveVisionKit/wiki/Install)
-* [Usage Guide](https://github.com/Crowsinc/LiveVisionKit/wiki/Usage-Guide)
+* [Set Up Guide](https://github.com/Crowsinc/LiveVisionKit/wiki/Set-Up-Guide)
+
 
 ### Filter Guides
 
