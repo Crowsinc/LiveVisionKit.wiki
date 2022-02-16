@@ -21,7 +21,7 @@ Every frame, the video stabiliser analyses the change in scenery to estimate the
     * **Homography**: Allows unrestricted warping of the frame for accurate results. This should be used by default.
     * **Affine**: Restricted to only 6 degrees of freedom. Slightly faster and produces more convincing results in some scenarios. However is inadequate for most streams and camera set ups. Works well when removing vibrations from a stationary camera.  
 
-* **Disable Stabilisation**: Deactivates stabilisation while retaining the specified crop and stream delay. Used for seamlessly enabling and disabling stabilisation without distracting viewers by suddenly applying the crop or pausing the stream to reach the necessary stream delay. Also useful for comparing the stream with/without stabilisation. 
+* **Disable Stabilisation**: Deactivates stabilisation while retaining the specified crop and stream delay. Used for seamlessly enabling and disabling stabilisation without distracting viewers by suddenly applying the crop or pausing the stream to reach the stream delay. Also useful for comparing the stream with/without stabilisation. 
 
 * **Test Mode**: Aids in testing by drawing the following information to the screen:
     * **Frame Time**: The amount of time required to stabilise a single frame on your computer. To avoid stream lag, this number should be well below 16ms for a 60FPS stream and 33ms for a 30FPS stream. 
