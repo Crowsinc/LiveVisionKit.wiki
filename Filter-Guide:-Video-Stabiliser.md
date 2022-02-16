@@ -13,13 +13,15 @@ Every frame, the video stabiliser analyses the change in scenery to estimate the
 ### Settings
 * **Smoothing Radius**: How many past and future frames to consider when calculating the smoothed camera motion. Unfortunately time travel doesn't exist yet so we must settle for introducing a stream delay proportional to the radius. Higher values generally lead to smoother motion that is less reactive to quick camera movements. 
 
-* **Frame Delay**: Displays the stream delay, in milliseconds, required to achieve the chosen **smoothing radius**. The delay scales with the stream frame rate, so switching from 60FPS to 30FPS will double the delay. 
+* **Stream Delay**: Displays the stream delay, in milliseconds, required to achieve the chosen **smoothing radius**. The delay scales with the stream frame rate, so switching from 60FPS to 30FPS will double the delay. 
 
 * **Crop**: The percentage crop to apply to the stream. The crop limits how much a frame can move to perform stabilisation. Choosing a crop requires compromising between how much video resolution is lost and how large of a camera movement can be stabilised.
 
 * **Motion Model**: The mathematical model used for camera motion estimation and smoothing. The choices are:
     * **Homography**: Allows unrestricted warping of the frame for accurate results.
     * **Affine**: Restricted to only 6 degrees of freedom. Slightly faster and produces more convincing results in some scenarios. However is inadequate for most streams and camera set ups. Works well when removing vibrations from a stationary camera.  
+
+* **Disable Stabilisation**: Deactivates stabilisation while retaining the specified crop and frame delay. Used for seamlessly enabling and disabling stabilisation without distracting viewers by suddenly applying the crop or pausing the stream to reach the necessary stream delay. Also useful for comparing the stream with/without stabilisation. 
 
 ### Best Practices
 
