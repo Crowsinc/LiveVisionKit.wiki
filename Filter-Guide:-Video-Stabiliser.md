@@ -23,6 +23,12 @@ Every frame, the video stabiliser analyses the change in scenery to estimate the
 
 * **Disable Stabilisation**: Deactivates stabilisation while retaining the specified crop and stream delay. Used for seamlessly enabling and disabling stabilisation without distracting viewers by suddenly applying the crop or pausing the stream to reach the necessary stream delay. Also useful for comparing the stream with/without stabilisation. 
 
+* **Test Mode**: Aids in testing by drawing the following information to the screen:
+    * **Frame Time**: The amount of time required to stabilise a single frame on your computer. To avoid stream lag, this number should be well below 16ms for a 60FPS stream and 33ms for a 30FPS stream. 
+    * **Crop Rectangle**: Indicates the resulting visible region after applying the specified **crop**.
+    * **Tracking Markers**: Shows the tracking markers used for camera motion estimation. Looks cool and useful for debugging problems.
+
 ### Best Practices
+Not all streaming environments are suitable for stabilisation. For camera motion estimation to be accurate, the video must primarily consist of detailed scenery whose motion within the video is the direct result of camera movement. Visually large Mirrors, objects, vehicles, animals, and people which move independently of the camera can confuse the filter; leading to undesirable jerky motion. Stabilising the camera is equivalent to stabilising the scenery, so you want the scenery to dominate the content of the stream. One should note that objects moving in synchrony with the camera will become unstabilised after the camera motion is smoothed. This effect is most noticeable on the streamer's head, face and shadow when the camera is shoulder mounted.  
 
 
