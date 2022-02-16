@@ -18,7 +18,7 @@ Every frame, the video stabiliser analyses the change in scenery to estimate the
 * **Crop**: The percentage crop to apply to the stream. The crop provides a hard limit on how much a frame can move to perform stabilisation. Choosing a crop requires compromising between how much video resolution is lost and how large of a camera movement can be stabilised.
 
 * **Motion Model**: The mathematical model used for camera motion estimation and smoothing. The choices are:
-    * **Homography**: Allows unrestricted warping of the frame for accurate results.
+    * **Homography**: Allows unrestricted warping of the frame for accurate results. This should be used by default.
     * **Affine**: Restricted to only 6 degrees of freedom. Slightly faster and produces more convincing results in some scenarios. However is inadequate for most streams and camera set ups. Works well when removing vibrations from a stationary camera.  
 
 * **Disable Stabilisation**: Deactivates stabilisation while retaining the specified crop and stream delay. Used for seamlessly enabling and disabling stabilisation without distracting viewers by suddenly applying the crop or pausing the stream to reach the necessary stream delay. Also useful for comparing the stream with/without stabilisation. 
