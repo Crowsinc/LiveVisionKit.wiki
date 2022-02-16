@@ -2,6 +2,8 @@
 
 Every frame, the video stabiliser analyses the change in scenery to estimate the motion of the camera. The frame is then corrected by moving it to such that the camera motion is perceived to be smoother by the viewer. Necessarily, the frame must be cropped to allow it to move around without introducing any visible gaps in the stream. The [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0) filter is intended to be used along side the stabiliser to bring the video back to full resolution. Additionally the stream content must be suitable for camera motion estimation. This is detailed in the **Best Practices** section. 
 
+**Demonstration Video:** Coming soon...
+
 ### Specifications
 * **Performance Impact:** High (>5ms)
 * **Special Requirements:** 
