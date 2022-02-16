@@ -13,7 +13,7 @@ Every frame, the video stabiliser analyses the change in scenery to estimate the
 ### Settings
 * **Smoothing Radius**: How many past and future frames to consider when calculating the smoothed camera motion. Unfortunately time travel doesn't exist yet so we must settle for introducing a stream delay proportional to the radius. Higher values generally lead to smoother motion that is less reactive to quick camera movements. 
 
-* **Stream Delay**: Displays the stream delay required to achieve the chosen **smoothing radius**. The delay scales with the stream frame rate, so switching from 60FPS to 30FPS will double the delay. 
+* **Stream Delay**: Displays the stream delay required to achieve the chosen smoothing radius. The delay scales with the stream frame rate, so switching from 60FPS to 30FPS will double the delay. 
 
 * **Crop**: The percentage crop to apply to the stream. The crop provides a hard limit on how much a frame can move to perform stabilisation. Choosing a crop requires compromising between how much video resolution is lost and how large of a camera movement can be stabilised.
 
