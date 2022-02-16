@@ -8,7 +8,7 @@ Every frame, the video stabiliser analyses the change in scenery to estimate the
 * **Performance Impact:** High (>5ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
-    * Must be created before the [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0) filter for scaling to work. 
+    * Must be created/applied before the [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0) filter for scaling to work. 
 
 ### Settings
 * **Smoothing Radius**: How many past and future frames to consider when calculating the smoothed camera motion. Unfortunately time travel doesn't exist yet so we must settle for introducing a stream delay proportional to the radius. Higher values generally lead to smoother motion that is less reactive to quick camera movements. 
