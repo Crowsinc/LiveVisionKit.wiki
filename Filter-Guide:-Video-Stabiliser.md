@@ -31,6 +31,8 @@ Every frame, the video stabiliser analyses the change in scenery to estimate the
 ### Best Practices
 Not all streaming environments are suitable for stabilisation. For camera motion estimation to be accurate, the video must primarily consist of detailed scenery whose motion within the video is the direct result of camera movement. Visually large mirrors, objects, vehicles, animals, and people which move independently of the camera can confuse the filter; leading to undesirable jerky motion. **As a rule of thumb, stabilising the camera is equivalent to stabilising the scenery, so you want the scenery to dominate the content of the stream.** 
 
-When streaming from a mounted camera you should keep in mind that objects moving in synchrony with the camera will become unstabilised after the camera motion is smoothed. For example, your head, hands or shadow may become shaky when stabilisation is used with a shoulder-mounted camera.  
+When streaming from a mounted camera you should keep in mind that objects moving in synchrony with the camera will become unstabilised after the camera motion is smoothed. Your head, hands or shadow may become shaky when stabilisation is used with a shoulder-mounted camera. 
+
+ 
 
 
