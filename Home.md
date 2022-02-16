@@ -2,7 +2,7 @@
 ---------------
 LiveVisionKit is an OBS Studio plugin designed to provide streamers with purpose built tools for enhancing their remote IRL streams. This wiki provides official guides on the installation and use of LiveVisionKit. If you are looking to start using LiveVisionKit it is highly recommended that you get started with the [set up guide](https://github.com/Crowsinc/LiveVisionKit/wiki/Set-Up-Guide).  
 
-LiveVisionKit currently features two effects filters and two video filters. Detailed guides exist on the use and best practices of each filter. Links to these are provided below:
+LiveVisionKit currently features two effects filters and two video filters. Detailed guides on the use and best practices of each filter are provided below:
 
 #### Effects Filters
 * [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0)
