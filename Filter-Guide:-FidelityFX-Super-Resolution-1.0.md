@@ -12,4 +12,4 @@ This filter uses AMD's FidelityFX Super Resolution 1.0 technology to provide a h
 * **Output Size**: The desired resolution that the filter will scale to.
 
 ### Best Practices
-When scaling a video to the base resolution of the stream, the filter can be configured to match the canvas size. The scaling automatically turns off when unnecessary, so there is no need to manually disable the filter.
+When scaling a video to the base resolution of the stream, the filter can be directly configured to always match the canvas size. The scaling automatically turns off when unnecessary, so there is no need to manually disable the filter.
