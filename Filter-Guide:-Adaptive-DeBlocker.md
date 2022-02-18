@@ -8,6 +8,7 @@ An H.264 encoder operates on a grid of 16x16 pixels called macroblocks. When the
 * **Performance Impact:** Medium (>3ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
+    * Must be applied before HUD elements (donations, subscriptions etc.)
 
 ### Settings
 * **Strength**: The strength determines the threshold between low and high detailed parts of the scene. A higher strength allows the filter to handle more significant blocking artifacts but may lead to unintentional blurring of less prominent scenery such as far away bushes. 
