@@ -12,7 +12,7 @@ An H.264 encoder operates on a grid of 16x16 pixels called macroblocks. When the
 ### Settings
 * **Strength**: The strength determines the threshold between low and high detailed parts of the scene. A higher strength allows the filter to handle more significant blocking artifacts but may lead to unintentional blurring of less prominent scenery such as far away bushes. 
 
-* **Test Mode*: Aids in testing by drawing the following information to the screen:
+* **Test Mode**: Aids in testing by drawing the following information to the screen:
     * **Frame Time**: The amount of time required to filter a single frame on your computer. To avoid stream lag, this number should be well below 16ms for a 60FPS stream and 33ms for a 30FPS stream. 
     * **Low Detail Selection**: The low detail regions selected for smoothing are shaded. This lets you observe how the choice of strength affects your stream. 
 
