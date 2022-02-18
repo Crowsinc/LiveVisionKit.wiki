@@ -8,7 +8,7 @@ This filter uses AMD's FidelityFX CAS technology to sharpen blurry edges and giv
     * Should be applied after [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0).
 
 ### Settings
-* **Sharpeness**: The amount of adaptive sharpening to perform. Higher values lead to more sharpening.
+* **Sharpness**: The amount of adaptive sharpening to perform. Higher values lead to more sharpening.
 
 ### Best Practices
 AMD have done a phenomenal job at making sure FidelityFX CAS only sharpens parts of the image which actually need it. You can safely leave the sharpness somewhere between 0.8-1.0 for all stream content.
