@@ -1,4 +1,4 @@
-**A port of AMD's FidelityFX Super Resolution 1.0 (FSR) technology.**
+**A port of AMD's FidelityFX Super Resolution 1.0 (FSR) filter.**
 
 This filter uses AMD's FidelityFX Super Resolution 1.0 technology to provide a high performance video scaling solution that is on the same level as Lanczos, while being less susceptible to ringing artifacts. The [FidelityFX Contrast Adaptive Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Contrast-Adaptive-Sharpening) filter should be applied afterwards for an additional quality boost.
 
