@@ -8,7 +8,7 @@ Every frame, the video stabiliser analyses the change in scenery to estimate the
 * **Performance Impact:** High (>5ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
-    * Must be created/applied before the [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0) filter for scaling to work. 
+    * Must be **created and applied** before the [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0) filter for scaling to work. 
     * Must be applied before HUD elements (donations, subscriptions etc.)
 
 ### Settings
