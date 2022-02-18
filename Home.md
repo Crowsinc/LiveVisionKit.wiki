@@ -4,13 +4,13 @@ LiveVisionKit (LVK) is an OBS Studio plugin designed to provide streamers with p
 
 LiveVisionKit currently features two effects filters and two video filters. Detailed guides on the use and best practices of each filter are provided below:
 
-#### Effects Filters
-* [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0)
-* [FidelityFX Contrast Adaptive Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Contrast-Adaptive-Sharpening)
-
 #### Video Filters
 * [Video Stabiliser](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Video-Stabiliser)
 * [Adaptive De-Blocker](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Adaptive-DeBlocker)
+
+#### Effects Filters
+* [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0)
+* [FidelityFX Contrast Adaptive Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Contrast-Adaptive-Sharpening)
 
 
 
