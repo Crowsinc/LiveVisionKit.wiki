@@ -18,6 +18,4 @@ An H.264 encoder operates on a grid of 16x16 pixels called macroblocks. When the
     * **Low Detail Selection**: The low detail regions selected for smoothing. This lets you observe how the choice of strength affects your stream. 
 
 ### Best Practices
-The adaptive deblocker is intended to be ran at a strength of 1, which provides a good compromise between deblocking performance and retaining as much detail as possible. The higher strengths may lead to some unintentional blurring of scenery, so should only be used when the blocking artifacts are extensive across the entire frame. Some people may find that their skin is classified as low detail by the filter, especially at higher strengths. This can lead to a skin beautification effect which may not be desirable.   
-
-When the camera is moved, blocking artifacts can have very abrupt frame-to-frame color changes. The adaptive deblocker cannot currently lessen this effect so it will persist in the stream despite the removal of the blocking artifacts. 
+The strength setting should be set to the highest value that doesn't cause undesired blurring or detail loss across the expected scenery of the stream. Some people may find that their skin is classified as low detail by the filter, especially at higher strengths. This can lead to a skin beautification effect which may not be desirable.   
