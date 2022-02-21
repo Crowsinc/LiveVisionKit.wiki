@@ -8,6 +8,7 @@ An H.264 encoder operates on a grid of 16x16 pixels called macroblocks. When the
 * **Performance Impact:** Medium (>3ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
+    * Should be the first filter applied.
     * Must be applied before HUD elements (donations, subscriptions etc.)
 
 ### Settings
