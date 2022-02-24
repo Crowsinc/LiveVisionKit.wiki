@@ -7,6 +7,8 @@ LiveVisionKit currently features two effects filters and two video filters. Deta
 #### Video Filters
 * [Video Stabiliser](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Video-Stabiliser)
 * [Adaptive De-Blocker](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Adaptive-DeBlocker)
+* [Lens Correction](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Lens-Correction)
+* [Calibration Tool](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Calibration-Tool)
 
 #### Effects Filters
 * [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0)
