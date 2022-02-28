@@ -12,7 +12,7 @@ Every frame, the video stabiliser analyses the change in scenery to estimate the
     * Must be applied before HUD elements (donations, subscriptions etc.)
 
 ### Settings
-* **Smoothing Radius**: How many past and future frames to consider when calculating the smoothed camera motion. Unfortunately time travel doesn't exist yet so we must settle for introducing a stream delay proportional to the radius. Higher values generally lead to smoother motion that is less reactive to quick camera movements. 
+* **Smoothing Radius**: How many past and future frames to consider when calculating the smoothed camera motion. Unfortunately time travel doesn't exist yet so we must settle for introducing a stream delay proportional to the radius. Higher values generally lead to smoother motion that is less reactive to camera movements. 
 
 * **Stream Delay**: Displays the stream delay required to achieve the chosen smoothing radius. The delay scales with the stream frame rate, so switching from 60FPS to 30FPS will double the delay. 
 
