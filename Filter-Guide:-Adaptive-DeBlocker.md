@@ -5,7 +5,7 @@ An H.264 encoder operates on a grid of 16x16 pixels called macroblocks. When the
 **Demonstration Video:** https://youtu.be/LCrVeJ-H1IY
 
 ### Specifications
-* **Performance Impact:** Medium (>3ms)
+* **Performance Impact:** Medium (>1ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
     * Should be the first filter applied.
