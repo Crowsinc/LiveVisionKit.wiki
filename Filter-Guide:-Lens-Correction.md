@@ -1,1 +1,19 @@
-Coming soon...
+**A camera lens correcting filter for removing lens distortion.**
+
+Almost all camera lens contain optical distortion, which often leads to the squishing or stretching of scenery near the center and edges of the frame. This filter aims to correct this distortion, resulting in more realistic video.
+
+### Specifications
+* **Development Status:** Experimental; it works, but is subject to changes/reworks.
+* **Performance Impact:** Low (<1ms)
+* **Special Requirements:**
+    * Must have an OpenCL capable GPU.
+    * Must perform camera calibration with the [Calibration Tool](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Calibration-Tool).
+    * Must be applied before HUD elements (donations, subscriptions etc.)
+
+### Settings
+* **Calibration Profile:** The calibration profile for the camera and lens combo in use.
+* **Correct Lens Distortion:** Enables the correction of lens distortion.
+
+### Best Practices
+The filter should be applied to video under the same conditions used for creating the calibration profile. In practice, this means that the same camera, lens and resolution (no crop etc.) must be used.
+
