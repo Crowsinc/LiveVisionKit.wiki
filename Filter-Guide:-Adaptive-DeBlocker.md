@@ -17,7 +17,7 @@ An H.264 encoder operates on a grid of 16x16 pixels called macroblocks. When the
 
 * **Test Mode**: Aids in testing by drawing the following information to the screen:
     * **Frame Time**: The amount of time required to filter a single frame on your computer. To avoid stream lag, this number should be well below 16ms for a 60FPS stream and 33ms for a 30FPS stream. 
-    * **Low Detail Selection**: The low detail regions selected for smoothing. This lets you observe how the choice of strength affects your stream. 
+    * **Deblocking Selection**: The low detail regions selected for deblockinh. This lets you observe how the choice of strength affects your stream. 
 
 ### Best Practices
-The strength setting should be set to the highest value that doesn't cause undesired blurring or detail loss across the expected scenery of the stream. The default setting of 3 makes a good compromise between de-blocking performance and minimisation of blurring. Some people may find that their skin is classified as low detail by the filter, especially at higher strengths. This can lead to a skin beautification effect which may not be desirable.   
+The strength setting should be set to the highest value that doesn't cause undesired blurring or detail loss across the expected scenery of the stream. The default setting of 3 makes a good compromise between de-blocking performance and minimization of blurring. Some people may find that their skin is classified as low detail by the filter. This can lead to a skin beautification effect which may not be desirable.   
