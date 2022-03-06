@@ -6,7 +6,7 @@ This filter uses AMD's FidelityFX Super Resolution 1.0 technology to provide a h
 * **Performance Impact:** Low (<1ms)
 * **Special Requirements:** 
     * Should be applied before [FidelityFX Contrast Adaptive Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Contrast-Adaptive-Sharpening).
-    * Should be applied after color correction and any de-noising.
+    * Should be applied after color correction and any denoising.
 
 ### Settings
 * **Output Size**: The desired resolution that the filter will scale to.
