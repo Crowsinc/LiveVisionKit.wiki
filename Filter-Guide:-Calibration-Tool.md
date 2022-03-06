@@ -1,6 +1,6 @@
 **A tool for creation camera calibration profiles to use in other filters.**
 
-This tool uses a [calibration pattern](https://github.com/opencv/opencv/blob/4.x/doc/pattern.png) to facilitate the creation of calibration profiles for use in camera/lens specific filters; such as the [Lens Correction](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Lens-Correction) filter. Check out the **Best Practices** section for instructions.
+This tool uses a [calibration pattern](https://github.com/opencv/opencv/blob/4.x/doc/pattern.png) to facilitate the creation of calibration profiles for use in camera/lens specific filters, such as the [Lens Correction](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Lens-Correction) filter. Check out the **Best Practices** section for instructions.
 
 ### Specifications
 * **Development Status:** Experimental; it works, but is subject to changes/reworks.
