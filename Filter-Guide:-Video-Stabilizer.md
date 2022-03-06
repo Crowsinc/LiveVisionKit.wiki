@@ -20,14 +20,19 @@ The video stabilizer analyses the change in scenery to estimate the motion of th
 * **Crop**: The percentage crop to apply to the video. The crop provides a hard limit on how much a frame can move to perform stabilization. Choosing a crop requires compromising between how much video resolution is lost and how large of a camera movement can be stabilized.
 
 * **Motion Model**: The mathematical model used for camera motion estimation and smoothing. The choices are:
+
     * **Homography**: Allows unrestricted warping of the frame for accurate results. This should be used by default.
+
     * **Affine**: Restricted to only 4 degrees of freedom. Slightly faster and produces more realistic results in some scenarios. However is inadequate for most video and camera set ups. Ideal for removing vibrations from a stationary camera.  
 
 * **Disable Stabilization**: Deactivates stabilization while retaining the specified crop and video delay. Used for seamlessly enabling and disabling stabilization without distracting viewers with the sudden application of the crop or pausing the video to reach the delay. Also useful for comparing the video with/without stabilization. 
 
 * **Test Mode**: Aids in testing by drawing the following information to the screen:
-    * **Frame Time**: The amount of time required to stabilize a single frame on your computer. To avoid stream lag, this number should be well below 16ms for a 60FPS stream and 33ms for a 30FPS stream. 
+
+    * **Frame Time**: The amount of time required to stabilize a single frame on your computer. To avoid stream lag, this number should be well below 16ms for a 60FPS stream and 33ms for a 30FPS stream.
+ 
     * **Crop Rectangle**: Displays the specified crop region.
+
     * **Tracking Markers**: Shows the tracking markers used for camera motion estimation. Looks cool and useful for debugging problems.
 
 ### Best Practices
