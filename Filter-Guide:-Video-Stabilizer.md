@@ -6,7 +6,7 @@ The video stabilizer analyses the change in scenery to estimate the motion of th
 
 ### Specifications
 * **Development Status:** Mature; expect parameter tweaking and bug fixing.
-* **Performance Impact:** High (>4ms)
+* **Performance Impact:** High (>3ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
     * Must be **created and applied** before the [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0) filter for scaling to work. 
