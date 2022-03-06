@@ -1,6 +1,6 @@
-#### An ultra-fast video stabiliser used to smooth out camera motions in real time.
+#### An ultra-fast video stabilizer used to smooth out camera motions in real time.
 
-The video stabiliser analyses the change in scenery to estimate the motion of the camera and corrects it by moving each frame so the camera motion is perceived to be smoother by the viewer. Necessarily, the frame must be cropped to allow it to move around without introducing any visible gaps in the video. The [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0) filter is intended to be used along side the stabiliser to bring the video back to full resolution after the crop is applied. For the stabiliser to do its job the video content must be suitable for camera motion estimation. This is detailed in the **Best Practices** section. 
+The video stabilizer analyses the change in scenery to estimate the motion of the camera and corrects it by moving each frame such that it is perceived to be smoother by the viewer. Necessarily, the frame must be cropped to allow it to move around without introducing any visible gaps in the video. The [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0) filter is intended to be used along side the stabilizer to bring the video back to full resolution after the crop is applied. For the stabilizer to do its job, the video content must be suitable for camera motion estimation. This is detailed in the **Best Practices** section. 
 
 **Demonstration Videos:** https://youtu.be/pRuunKTxegI, https://youtu.be/se3dSCvFdXc
 
