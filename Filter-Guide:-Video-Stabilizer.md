@@ -5,6 +5,7 @@ The video stabilizer analyses the change in scenery to estimate the motion of th
 **Demonstration Videos:** https://youtu.be/pRuunKTxegI, https://youtu.be/se3dSCvFdXc
 
 ### Specifications
+* **Development Status:** Mature, expect parameter tweaking and potential bug fixing.
 * **Performance Impact:** High (>4ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
@@ -14,24 +15,24 @@ The video stabilizer analyses the change in scenery to estimate the motion of th
 ### Settings
 * **Smoothing Radius**: How many past and future frames to consider when calculating the smoothed camera motion. Unfortunately time travel doesn't exist yet so we must settle for introducing a video delay proportional to the radius. Higher values generally lead to smoother motion that is less reactive to camera movements. 
 
-* **Stream Delay**: Displays the video delay required to achieve the chosen smoothing radius. The delay scales with the frame rate, so switching from 60FPS to 30FPS will double the delay. 
+* **Stream Delay**: Displays the delay introduced to achieve the chosen smoothing radius. The delay scales with the frame rate, so switching from 60FPS to 30FPS will double the delay. 
 
-* **Crop**: The percentage crop to apply to the video. The crop provides a hard limit on how much a frame can move to perform stabilisation. Choosing a crop requires compromising between how much video resolution is lost and how large of a camera movement can be stabilised.
+* **Crop**: The percentage crop to apply to the video. The crop provides a hard limit on how much a frame can move to perform stabilization. Choosing a crop requires compromising between how much video resolution is lost and how large of a camera movement can be stabilized.
 
 * **Motion Model**: The mathematical model used for camera motion estimation and smoothing. The choices are:
     * **Homography**: Allows unrestricted warping of the frame for accurate results. This should be used by default.
-    * **Affine**: Restricted to only 4 degrees of freedom. Slightly faster and produces more realistic results in some scenarios. However is inadequate for most videos and camera set ups. Works well when removing vibrations from a stationary camera.  
+    * **Affine**: Restricted to only 4 degrees of freedom. Slightly faster and produces more realistic results in some scenarios. However is inadequate for most video and camera set ups. Ideal for removing vibrations from a stationary camera.  
 
-* **Disable Stabilisation**: Deactivates stabilisation while retaining the specified crop and video delay. Used for seamlessly enabling and disabling stabilisation without distracting viewers with the sudden application of the crop or pausing the video to reach the delay. Also useful for comparing the video with/without stabilisation. 
+* **Disable Stabilization**: Deactivates stabilization while retaining the specified crop and video delay. Used for seamlessly enabling and disabling stabilization without distracting viewers with the sudden application of the crop or pausing the video to reach the delay. Also useful for comparing the video with/without stabilization. 
 
 * **Test Mode**: Aids in testing by drawing the following information to the screen:
-    * **Frame Time**: The amount of time required to stabilise a single frame on your computer. To avoid stream lag, this number should be well below 16ms for a 60FPS stream and 33ms for a 30FPS stream. 
-    * **Crop Rectangle**: Indicates the resulting visible region after applying the specified crop.
+    * **Frame Time**: The amount of time required to stabilize a single frame on your computer. To avoid stream lag, this number should be well below 16ms for a 60FPS stream and 33ms for a 30FPS stream. 
+    * **Crop Rectangle**: Displays the specified crop region.
     * **Tracking Markers**: Shows the tracking markers used for camera motion estimation. Looks cool and useful for debugging problems.
 
 ### Best Practices
-Not all environments are suitable for stabilisation. For camera motion estimation to be accurate, the video must primarily consist of detailed scenery whose motion within the video is the direct result of camera movement. Visually large mirrors, objects, vehicles, animals, and people which move independently of the camera can confuse the filter; leading to undesirable jerky motion. **As a rule of thumb, stabilising the camera is equivalent to stabilising the scenery, so you want the scenery to dominate the content of the stream. The 'disable stabilisation' setting exists so that stabilisation may be seamlessly toggled on when the content is suitable and off when it isn't.** 
+Not all environments are suitable for stabilization. The filter will stabilize with respect to the stream content which takes up the most screen space on the video and is detailed. For proper stabilization, you need to ensure that the landscape dominates the content of the video. Anything detailed which takes up at least ~1/3 of the video and moves independently of the camera can lead to improper stabilization. **The 'disable stabilization' setting exists so that stabilization may be seamlessly toggled on when the content is suitable and off when it isn't.** 
 
-When streaming from a mounted camera you should keep in mind that objects moving in synchrony with the camera will become unstabilised after the camera motion is smoothed. This means your head, hands and shadow may become shaky when stabilisation is used with a shoulder-mounted camera. 
+Anything moving in synchrony with the camera will become unstable after the camera motion is smoothed. This means your head, hands and shadow may become shaky when stabilization is used with a shoulder-mounted camera. 
 
-The crop setting should be chosen so that the stabiliser can handle most of the expected motion in the video while minimising the amount of content that is lost. A crop of 4% is enough for removing most vibrations, while a larger crop of 8-12% may be necessary to handle swaying motions caused by walking. Motions which cannot be stabilised with the given crop will appear as sudden jerks in a previously smooth video.
+The crop setting should be chosen so that the stabilizer can handle most of the expected motion in the video while minimizing the amount of content that is lost. A crop of 4% is enough for removing most vibrations, while a larger crop of 8-12% may be necessary to handle swaying motions caused by walking. Motions which cannot be stabilized with the given crop will appear as sudden jerks in a previously smooth video.
