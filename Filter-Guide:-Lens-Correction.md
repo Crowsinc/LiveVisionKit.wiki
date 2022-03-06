@@ -12,6 +12,7 @@ Almost all camera lens contain optical distortion, which often leads to the squi
 
 ### Settings
 * **Calibration Profile:** The calibration profile for the camera and lens combo in use.
+
 * **Correct Lens Distortion:** Enables the correction of lens distortion.
 
 ### Best Practices
