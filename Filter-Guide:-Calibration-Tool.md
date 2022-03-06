@@ -22,7 +22,7 @@ This tool uses a calibration pattern to facilitate the creation of calibration p
 ### Instructions
 **We recommended reading all instructions before attempting.**
 
-1. Download and print the [calibration pattern](https://github.com/opencv/opencv/blob/4.x/doc/pattern.png) on white paper. Then use clear tape on the corners to adhere it flat to a white rigid surface such as a door, within a well lit area. You should also measure the side length of the black squares in millimeters. If no scaling was applied during printing, they *should* be 24mm.
+1. Download and print the [calibration pattern](https://github.com/opencv/opencv/blob/4.x/doc/pattern.png) on white paper. Then use clear tape on the corners to adhere it flat to a white rigid surface such as a door within a brightly lit area. You should also measure the side length of the black squares in millimeters. If no scaling was applied during printing, they *should* be 24mm.
 
 2. Set up OBS so that the calibration tool filter can be applied to raw, unaltered video taken by the camera and lens combo being calibrated. We recommend recording a video, and then loading it into OBS through the VLC Video Source with the calibration tool applied. You may also do it with a live video feed, but you may need two people, one to control the camera and one to control the calibration tool. The calibration tool will overlay some information on the video which informs you on the calibration status and progress.
 
