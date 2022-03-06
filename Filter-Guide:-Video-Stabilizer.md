@@ -5,7 +5,7 @@ The video stabilizer analyses the change in scenery to estimate the motion of th
 **Demonstration Videos:** https://youtu.be/pRuunKTxegI, https://youtu.be/se3dSCvFdXc
 
 ### Specifications
-* **Development Status:** Mature, expect parameter tweaking and potential bug fixing.
+* **Development Status:** Mature, expect parameter tweaking and bug fixing.
 * **Performance Impact:** High (>4ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
