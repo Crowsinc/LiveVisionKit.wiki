@@ -1,6 +1,6 @@
-**A tool for creation camera calibration profiles to use in other filters.**
+**A tool for creating camera calibration profiles to use in other filters.**
 
-This tool uses a calibration pattern to facilitate the creation of calibration profiles for use in camera/lens specific filters, such as the [Lens Correction](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Lens-Correction) filter. Check out the **Instructions** section for instructions.
+This tool uses a calibration pattern to facilitate the creation of calibration profiles for use in camera/lens specific filters, such as the [Lens Correction](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Lens-Correction) filter. Check out the **Instructions** to use perform calibrations.
 
 ### Specifications
 * **Development Status:** Experimental; it works, but is subject to changes/reworks.
@@ -20,25 +20,20 @@ This tool uses a calibration pattern to facilitate the creation of calibration p
 * **Reset:** Resets the calibration progress, starting a new calibration. 
 
 ### Instructions
-**We recommended reading all instructions before attempting.**
+**Read all instructions before attempting.**
 
-1. Download and print the [calibration pattern](https://github.com/opencv/opencv/blob/4.x/doc/pattern.png) on white paper. Then use clear tape on the corners to adhere it flat to a white rigid surface such as a door within a brightly lit area. You should also measure the side length of the black squares in millimeters. If no scaling was applied during printing, they *should* be 24mm long.
+1. Download and print the [calibration pattern](https://github.com/opencv/opencv/blob/4.x/doc/pattern.png) on white paper. Then use clear tape on the corners to adhere it flat to a white rigid surface, such as a door, within a brightly lit area. You should also measure the side length of the black squares in millimeters. If no scaling was applied during printing, they *should* be 24mm long.
 
-2. Set up OBS so that the calibration tool filter can be applied to raw, unaltered video taken by the camera and lens combo being calibrated. We recommend recording a video, and then loading it into OBS through the VLC Video Source with the calibration tool applied. You may also do it with a live video feed, but you may need two people, one to control the camera and one to control the calibration tool. The calibration tool will overlay some information on the video which informs you on the calibration status and progress.
+2. Set up OBS so the calibration tool video filter can be applied to raw, unaltered video taken by the camera and lens combo being calibrated. Recording a video, and loading it into OBS through the VLC Video Source with the calibration tool applied is recommended. It can also be done with a live video feed, but you may need two people; one to control the camera and one to control the calibration tool. Note that the calibration tool will overlay the following useful information onto the video:
+    * **Profile:** The chosen profile name.
+    * **Square Size:** The measured square size.
+    * **Captures Remaining:** The remaining number of captures required to finalize the calibration.  
+    * **Status:** The calibration status and any issues which must be resolved before finalization of the calibration. 
 
-3. Fill in the desired name of the calibration profile, and the measured square side length in millimeters.  
+3. Fill in the desired name of the calibration profile and the measured square side length in millimeters. 
 
-4. Stream/Record a video that replicates this **example video**. That is, with the calibration pattern straight ahead and then at 45 degrees left, right, up and down. Pan the camera such that the full calibration pattern appears in focus at the center and corners of the frame. For each of the 25 positions, press the Capture Frame button. If the capture was successful, the 'Captures Remaining' overlay will count down, and the corners of the pattern squares will be marked briefly. If the frame capture does not succeed, please try again, matching the conditions of the example video as much as possible. You may restart at any time with the Reset button. This **video** shows the example video with the frame captures being performed.
+4. Stream/Record a video that replicates this **example video**. As shown, the video should present the calibration pattern straight ahead and then at 45 degrees left, right, up and down. For each of those 5 angles, pan the camera so the full pattern appears in focus at the center and corners of the frame. 
 
-5. After all 25 positions are successfully captured, the Capture Frame button will become a Calibrate button which can be pressed to finalize the calibration. After calibration is complete, the status should be....
+5. Press the 'Capture Frame' button as shown in this **example video** for each of the positions mentioned in step 4. The corners of the inner squares of the pattern will be briefly highlighted and the 'Captures Remaining' overlay element will decrement. If this does not happen, or the corners do not match up with the inner squares, then the calibration tool is unable to locate the pattern. You should aim to imitate the conditions of the provided example video and try again.  
 
-
-
-
-
-
-
-
-
-
-
+6. After all 25 captures have been performed, the 'Capture Frame' button will become a 'Calibrate button'. When the 'Status' overlay element shows 'ready for calibration', the button will finalize the calibration and save it to the profile when pressed. The status will update to 'calibration successful!' when successfully completed. If 'calibration failed!' is displayed, then the calibration tool was unable to save the calibration to the desired profile.  
