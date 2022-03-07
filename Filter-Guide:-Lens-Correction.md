@@ -1,6 +1,6 @@
 **A camera lens correcting filter for removing lens distortion.**
 
-Almost all camera lens contain optical distortion, which often leads to the squishing or stretching of scenery near the center and edges of the frame. This filter aims to correct this distortion, resulting in more realistic video.
+Almost all camera lens contain some optical distortion which often leads to squishing or stretching of scenery near the center and edges of the frame. This filter aims to correct this distortion resulting in more realistic video.
 
 ### Specifications
 * **Development Status:** Experimental; it works, but is subject to changes/reworks.
