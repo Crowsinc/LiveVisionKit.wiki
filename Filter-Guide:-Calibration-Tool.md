@@ -1,6 +1,6 @@
 **A tool for creating camera calibration profiles to use in other filters.**
 
-This tool uses a calibration pattern to facilitate the creation of calibration profiles for use in camera/lens specific filters, such as the [Lens Correction](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Lens-Correction) filter. Check out the **Instructions** to use perform calibrations.
+This tool uses a calibration pattern to facilitate the creation of calibration profiles for use in camera/lens specific filters, such as the [Lens Correction](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Lens-Correction) filter. Check out the **Instructions** section learn how to perform calibrations.
 
 ### Specifications
 * **Development Status:** Experimental; it works, but is subject to changes/reworks.
