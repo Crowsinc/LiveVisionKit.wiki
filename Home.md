@@ -1,6 +1,6 @@
 ![LVK](https://github.com/Crowsinc/LiveVisionKit/blob/main/Assets/LiveVisionKit_Logo.png)
 ---------------
-LiveVisionKit (LVK) is an OBS Studio plugin which provides GPU accelerated real-time computer vision and image processing tools for manipulating and enhancing livestreams or recorded video. This wiki provides official guides on the installation and use of LiveVisionKit. If you are looking to start using LiveVisionKit please refer to the [set up guide](https://github.com/Crowsinc/LiveVisionKit/wiki/Set-Up-Guide).  
+LiveVisionKit (LVK) is an OBS Studio plugin which provides GPU accelerated real-time computer vision and image processing tools for manipulating and enhancing livestreams or recorded video. This wiki provides official guides on the installation and use of LiveVisionKit. If you are looking to start using LiveVisionKit please refer to the [installation](https://github.com/Crowsinc/LiveVisionKit/wiki/Install-Guide) and [set up](https://github.com/Crowsinc/LiveVisionKit/wiki/Set-Up-Guide) guides.  
 
 LiveVisionKit currently features two effects filters and four video filters. Detailed guides on the use and best practices of each filter are provided below:
 
