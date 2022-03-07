@@ -1,1 +1,19 @@
-Nothing is here yet... Check back once LiveVisionKit is released, or take a peek at the filter guides.
+**Please note that you need a powerful OpenCL capable graphics card to use the video filters. Check out the [set up guide](https://github.com/Crowsinc/LiveVisionKit/wiki/Set-Up-Guide) for more information.**
+
+## Windows
+1. Download and extract the latest Windows zip file from the [releases](https://github.com/Crowsinc/LiveVisionKit/releases) page. 
+
+2. The extracted folder is already in the OBS Studio folder structure. Copy the folder to the OBS Studio install location and overwrite the existing ``obs-studio`` folder to insert the LiveVisionKit files. By default this will be ``C:\Program Files\``.
+
+3. LiveVisionKit is now installed and will be available on the next launch of OBS Studio.
+
+## Linux
+
+1. LiveVisionKit requires [OpenCV 4.5.5](https://github.com/opencv/opencv/releases/tag/4.5.5) with OpenCL support to be installed. This may be done by via your package manager or by [building it from the source](https://docs.opencv.org/4.x/d0/d3d/tutorial_general_install.html) with the ``WITH_OPENCL`` flag turned on. Please check that you have installed the correct version by running ``opencv_version --opencl`` in the terminal. LiveVisionKit will run without OpenCL support, but you won't be able to use any of the provided video filters. 
+
+2. Download and extract the latest Linux zip file from the [releases](https://github.com/Crowsinc/LiveVisionKit/releases) page.
+
+3. The extracted folder is already in the OBS Studio folder structure. Copy the folder to the OBS Studio install location and overwrite the existing ``obs-studio`` folder to insert the LiveVisionKit files. By default this will be ``~/.config/`` however some package managers may install to their own private locations which you will need to find.
+
+4. LiveVisionKit is now installed and will be available on the next launch of OBS Studio.
+
