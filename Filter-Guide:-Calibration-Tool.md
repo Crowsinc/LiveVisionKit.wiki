@@ -24,7 +24,7 @@ This tool uses a calibration pattern to facilitate the creation of calibration p
 
 1. Download and print the [calibration pattern](https://github.com/opencv/opencv/blob/4.x/doc/pattern.png) on white paper. Then use clear tape on the corners to adhere it flat to a white rigid surface such as a door, within a brightly lit area. You should also measure the side length of the black squares in millimeters. If no scaling was applied during printing, they *should* be 24mm long.
 
-2. Set up OBS so the calibration tool filter can be applied to raw, unaltered video taken by the camera and lens combo being calibrated. Recording a video, and loading it into OBS through the VLC Video Source with the calibration tool applied is recommended. It can also be done with a live video feed, but you may need two people; one to control the camera and one to control the calibration tool. Note that the calibration tool will overlay the following useful information onto the video:
+2. Set up OBS so the calibration tool filter can be applied to unaltered video taken by the camera and lens combo being calibrated. We recommend recording a video and loading it into OBS through the VLC Video Source with the calibration tool applied. It can also be done with a live video feed but you may need two people; one to control the camera and one to control the calibration tool. Note that the calibration tool will overlay the following useful information onto the video:
     * **Profile:** The chosen profile name.
     * **Square Size:** The measured square size.
     * **Captures Remaining:** The remaining number of captures required to finalize the calibration.  
@@ -36,6 +36,6 @@ This tool uses a calibration pattern to facilitate the creation of calibration p
 
 5. Press the 'Capture Frame' button as shown in this [example video](https://youtu.be/UjWojtRql9c) for each of the positions mentioned in step 4. The corners of the inner squares of the pattern will be briefly highlighted and the 'Captures Remaining' overlay element will decrement. If this does not happen, or the corners do not match up with the inner squares, then the calibration tool is unable to locate the pattern. You should aim to imitate the conditions of the provided example video and try again.  
 
-6. After all 25 captures have been performed, the 'Capture Frame' button will become a 'Calibrate button'. When the 'Status' overlay element shows 'ready for calibration', the button will finalize the calibration and save it to the profile when pressed. The status will update to 'calibration successful!' when successfully completed. If 'calibration failed!' is displayed, then the calibration tool was unable to save the calibration to the desired profile.  
+6. The 'Capture Frame' button will become a 'Calibrate button' once all 25 captures are completed. When pressed while the 'Status' overlay element shows 'ready for calibration', the button will finalize the calibration and save it to the profile. The status will update to 'calibration successful!' if the profile was successfully saved. If 'calibration failed!' is displayed, the calibration tool was unable to save the calibration to the desired profile.  
 
-7. Your calibration profile should now appear for selection in filters which require it. The calibration tool may be removed if no longer needed.  
+7. Your calibration profile should now appear for selection in filters which require it. The filter may be removed if no longer needed.  
