@@ -1,4 +1,4 @@
-This page will be filled out properly when LiveVisionKit matures. 
+This page will be filled out properly as LiveVisionKit matures. 
 
 **Please check out the filter guides and consider the following points for now:**
 
