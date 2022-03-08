@@ -11,8 +11,7 @@ Almost all camera lens contain some optical distortion that often leads to squis
     * Must be applied before HUD elements (donations, subscriptions etc.)
 
 ### Settings
-* **Calibration Profile:** The calibration profile for the camera and lens combo in use.
-
+* **Calibration Profile:** The calibration profile for the camera and lens combo in use, created with the [Calibration Tool](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Calibration-Tool).
 * **Correct Lens Distortion:** Enables the correction of lens distortion.
 
 ### Best Practices
