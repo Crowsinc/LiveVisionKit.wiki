@@ -10,7 +10,7 @@ This filter uses AMD's FidelityFX Super Resolution 1.0 technology to provide a h
     * Should be applied after color correction and any denoising.
 
 ### Settings
-* **Output Size**: The desired resolution that the filter will scale to.
+* **Output Size**: The desired resolution after scaling.
 
 ### Best Practices
-When scaling to the base OBS output resolution, the filter can be configured to always scale to the canvas size. The scaling automatically turns off when unnecessary, so there is no need to manually disable the filter.
+The filter can be configured to always scale to the canvas size to make it always match the base OBS output resolution. The scaling automatically turns off when unnecessary, so there is no need to manually disable the filter.
