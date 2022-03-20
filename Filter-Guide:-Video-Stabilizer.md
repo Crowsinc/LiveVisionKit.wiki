@@ -1,6 +1,6 @@
 #### An ultra-fast video stabilizer used to smooth out camera motions in real time.
 
-The video stabilizer analyses the change in scenery to estimate the motion of the camera and corrects it by moving each frame such that it is perceived to be smoother by the viewer. Necessarily, the frame must be cropped to allow it to move around without introducing any visible gaps in the video. The [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0) filter is intended to be used along side the stabilizer to bring the video back to full resolution after the crop is applied. For the stabilizer to do its job, the video content must be suitable for camera motion estimation. This is detailed in the **Best Practices** section. 
+The video stabilizer analyses the change in scenery to estimate the motion of the camera and smooths it by counter-moving each frame. The frame must be cropped for it to move around without introducing any visible gaps in the video so some content will be lost around the edges. The video content must be suitable for camera motion estimation for the video stabilizer to work as expected. This is detailed in the **Best Practices** section. 
 
 **Demonstration Videos:** https://youtu.be/pRuunKTxegI, https://youtu.be/se3dSCvFdXc
 
@@ -9,7 +9,6 @@ The video stabilizer analyses the change in scenery to estimate the motion of th
 * **Performance Impact:** High (>3ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
-    * Must be **created and applied** before the [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0) filter for scaling to work. 
     * Must be applied before any HUD elements (donations, subscriptions etc.)
 
 ### Settings
