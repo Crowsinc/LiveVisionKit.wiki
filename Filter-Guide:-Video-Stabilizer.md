@@ -20,7 +20,7 @@ The video stabilizer analyses the change in scenery to estimate the motion of th
 
 * **Motion Model**: The mathematical model used for camera motion estimation and smoothing. The choices are:
 
-    * **Homography**: Allows unrestricted warping of the frame for accurate results. This should be used by default.
+    * **Homography**: Allows an unrestricted 8 degrees of freedom for accurately warping the frame. This should be used by default.
 
     * **Affine**: Restricted to only 4 degrees of freedom. Slightly faster and produces more realistic results in some scenarios. However is inadequate for most video and camera set ups. Ideal for removing vibrations from a stationary camera.  
 
