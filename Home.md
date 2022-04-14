@@ -12,7 +12,7 @@ LiveVisionKit currently features two effects filters and four video filters. Det
 
 #### Effects Filters
 * [AMD FSR 1.0 Video Scaler](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FSR-1.0-Video-Scaler)
-* [AMD FidelityFX Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Contrast-Adaptive-Sharpening)
+* [AMD FidelityFX Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FidelityFX-Sharpening)
 
 
 
