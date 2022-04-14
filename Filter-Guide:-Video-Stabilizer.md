@@ -35,7 +35,7 @@ The video stabilizer analyses the change in video scenery to estimate the motion
     * **Tracking Markers**: Shows the tracking markers used for camera motion estimation. Looks cool and useful for debugging problems.
 
 ### Best Practices
-Not all environments are suitable for stabilization. The filter will stabilize based on the scenery that is both detailed and takes up the most screen space on the video. You need to ensure that the landscape dominates the content of the video, otherwise the stabilization will not work as expected. Anything detailed which takes up at least ~1/3 of the video and moves independently of the camera can lead to improper stabilization. The 'disable stabilization' setting exists so that stabilization may be seamlessly toggled on when the content is suitable and off when it isn't.
+Not all environments are suitable for stabilization. The filter will stabilize based on the scenery that is both detailed and takes up the most screen space on the video. You need to ensure that the landscape dominates the content of the video, otherwise the stabilization will not work as expected. The 'disable stabilization' setting exists so that stabilization may be seamlessly toggled on when the content is suitable and off when it isn't.
 
 Anything moving in synchrony with the camera will become unstable after the camera motion is smoothed. This means your head, hands and shadow may become shaky when stabilization is used with a shoulder-mounted camera. 
 
