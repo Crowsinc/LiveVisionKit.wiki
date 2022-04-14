@@ -9,7 +9,7 @@
 ### Filter Guides
 
 * [AMD FSR 1.0 Video Scaler](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FSR-1.0-Video-Scaler)
-* [AMD FidelityFX Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Contrast-Adaptive-Sharpening)
+* [AMD FidelityFX Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FidelityFX-Sharpening)
 * [Video Stabilizer](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Video-Stabilizer)
 * [Adaptive De-Blocker](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Adaptive-DeBlocker)
 * [Lens Correction](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Lens-Correction)
