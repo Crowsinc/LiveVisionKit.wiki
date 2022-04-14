@@ -6,7 +6,7 @@ This filter uses AMD's FidelityFX CAS technology to sharpen blurry edges and giv
 * **Development Status:** Final; expect only bug fixing.
 * **Performance Impact:** Low (<1ms)
 * **Special Requirements:** 
-    * Should be applied after [FidelityFX Super Resolution 1.0](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0).
+    * Should be applied after [AMD FSR 1.0 Video Scaler](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Super-Resolution-1.0).
 
 ### Settings
 * **Sharpness**: The amount of adaptive sharpening to perform. Higher values lead to more sharpening.
