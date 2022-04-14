@@ -1,12 +1,12 @@
 **A general scaling and cropping filter, powered by a port of AMD's FidelityFX Super Resolution 1.0.**
 
-This filter uses AMD's FidelityFX Super Resolution 1.0 technology to provide a high performance video scaling and cropping solution that is comparable to Lanczos, while being less susceptible to ringing artifacts. The [FidelityFX Contrast Adaptive Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Contrast-Adaptive-Sharpening) filter should be applied afterwards for an additional quality boost.
+This filter uses AMD's FidelityFX Super Resolution 1.0 technology to provide a high performance video scaling and cropping solution that is comparable to Lanczos, while being less susceptible to ringing artifacts. The [AMD FidelityFX Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FidelityFX-Sharpening) filter should be applied afterwards for an additional quality boost.
 
 ### Specifications
 * **Development Status:** Final; expect only bug fixing.
 * **Performance Impact:** Low (<1ms)
 * **Special Requirements:** 
-    * Should be applied before [FidelityFX Contrast Adaptive Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-FidelityFX-Contrast-Adaptive-Sharpening).
+    * Should be applied before [AMD FidelityFX Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FidelityFX-Sharpening).
     * Should be applied after color correction and any denoising.
 
 ### Settings
