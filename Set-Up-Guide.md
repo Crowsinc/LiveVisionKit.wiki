@@ -11,6 +11,6 @@
     * FidelityFX Super Resolution 1.0
     * FidelityFX Contrast Adaptive Sharpening
 
-* LiveVisionKit filters are optimized to run smoothly on an RTX2070 Super. At least an RTX2060 or equivalent is recommended for running the video filters. When setting up the filters, it is up to you to monitor the OBS stats page and make sure the average frame render time stays below 16ms for 60FPS and 33ms for 30FPS to avoid skipping frames.
+* When setting up the filters, it is up to you to monitor the OBS stats page and make sure the average frame render time stays below 16ms for 60FPS and 33ms for 30FPS to avoid skipping frames.
 
 * Placing the LiveVisionKit video filters directly after each other will substantially increase overall performance. 
