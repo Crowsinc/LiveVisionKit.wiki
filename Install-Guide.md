@@ -1,6 +1,14 @@
 **Please note that you need a powerful OpenCL capable graphics card to use the video filters. Check out the [set up guide](https://github.com/Crowsinc/LiveVisionKit/wiki/Set-Up-Guide) for more information.**
 
-## Windows
+## Recommended System Requirements
+| Hardware    | Specification |
+| ----------- | ----------- |
+| CPU         | Intel 6th Gen Core i5, AMD Ryzen 3000 Series, or better |
+| RAM         | At least 8GB |
+| GPU         | Nvidia RTX 2060, AMD RX 5600XT, or better |
+| GPU VRAM    | At least 4GB |
+
+## Windows 10/11
 1. Download and extract the latest Windows zip file from the [releases](https://github.com/Crowsinc/LiveVisionKit/releases) page. 
 
 2. The extracted folder is already in the OBS Studio folder structure. Copy the ``obs-studio`` folder to the OBS Studio install location and overwrite the existing folder to insert the LiveVisionKit files. By default this will be ``C:\Program Files\``.
