@@ -8,8 +8,8 @@
     * Adaptive DeBlocker
     * Lens Correction
     * Video Stabilizer
-    * FidelityFX Super Resolution 1.0
-    * FidelityFX Contrast Adaptive Sharpening
+    * AMD FSR 1.0 Video Scaler
+    * AMD FidelityFX Sharpening
 
 * When setting up the filters, it is up to you to monitor the OBS stats page and make sure the average frame render time stays below 16ms for 60FPS and 33ms for 30FPS to avoid skipping frames.
 
