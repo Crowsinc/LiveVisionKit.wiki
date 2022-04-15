@@ -17,7 +17,7 @@
 
 ## Linux
 
-1. LiveVisionKit requires [OpenCV 4.5.5](https://github.com/opencv/opencv/releases/tag/4.5.5) with OpenCL support to be installed. This may be done by via your package manager or by [building it from the source](https://docs.opencv.org/4.x/d0/d3d/tutorial_general_install.html) with the ``WITH_OPENCL`` flag turned on. Please check that you have installed the correct version by running ``opencv_version --opencl`` in the terminal. LiveVisionKit will run without OpenCL support, but you won't be able to use any of the provided video filters. 
+1. LiveVisionKit requires [OpenCV 4.5.5](https://github.com/opencv/opencv/releases/tag/4.5.5) with OpenCL support to be installed. This may be done by via your package manager or by [building and installing it from the source](https://docs.opencv.org/4.x/d0/d3d/tutorial_general_install.html) with the ``WITH_OPENCL`` flag turned on. Please check that you have installed the correct version by running ``opencv_version --opencl`` in the terminal. LiveVisionKit will run without OpenCL support, but you won't be able to use any of the provided video filters. 
 
 2. Download and extract the latest Linux zip file from the [releases](https://github.com/Crowsinc/LiveVisionKit/releases) page.
 
