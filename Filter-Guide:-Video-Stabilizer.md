@@ -2,7 +2,7 @@
 
 The video stabilizer analyses the change in video scenery to estimate the motion of the camera, before smoothing it by counter-moving each frame. The frame must be cropped for it to move around without introducing any visible gaps in the video, so some content will be lost around the edges. Additionally, proper stabilization requires that the video content is suitable for camera motion estimation. This is detailed in the **Best Practices** section. 
 
-**Demonstration Videos:** https://youtu.be/pRuunKTxegI, https://youtu.be/se3dSCvFdXc
+**Demonstration Videos:** https://youtu.be/se3dSCvFdXc
 
 ### Specifications
 * **Development Status:** Mature; expect parameter tweaking and bug fixing.
