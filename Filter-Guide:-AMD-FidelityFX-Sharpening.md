@@ -3,7 +3,7 @@
 This filter uses AMD's FidelityFX CAS technology to sharpen blurry edges and give your stream a higher quality look at little to no cost. Sharpening is performed adaptively to ensure it never over-sharpens the image, as is typical of many sharpening filters. 
 
 ### Specifications
-* **Development Status:** Final; expect only bug fixing.
+* **Filter Type:** Effect Filter
 * **Performance Impact:** Low (<1ms)
 * **Special Requirements:** 
     * Should be applied after [AMD FSR 1.0 Video Scaler](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FSR-1.0-Video-Scaler).
