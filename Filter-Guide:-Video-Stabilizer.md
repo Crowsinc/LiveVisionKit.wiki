@@ -5,7 +5,7 @@ The video stabilizer analyses the change in video scenery to estimate the motion
 **Demonstration Videos:** https://youtu.be/se3dSCvFdXc
 
 ### Specifications
-* **Development Status:** Mature; expect parameter tweaking and bug fixing.
+* **Filter Type:** Video Filter
 * **Performance Impact:** High (>3ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
