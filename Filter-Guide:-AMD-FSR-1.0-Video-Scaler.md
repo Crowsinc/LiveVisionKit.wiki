@@ -3,7 +3,7 @@
 This filter uses AMD's FidelityFX Super Resolution 1.0 technology to provide a high performance video scaling and cropping solution that is comparable to Lanczos, while being less susceptible to ringing artifacts. The [AMD FidelityFX Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FidelityFX-Sharpening) filter should be applied afterwards for an additional quality boost.
 
 ### Specifications
-* **Development Status:** Final; expect only bug fixing.
+* **Filter Type:** Effect Filter
 * **Performance Impact:** Low (<1ms)
 * **Special Requirements:** 
     * Should be applied before [AMD FidelityFX Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FidelityFX-Sharpening).
