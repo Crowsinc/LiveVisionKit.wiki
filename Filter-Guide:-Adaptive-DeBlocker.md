@@ -9,9 +9,9 @@ An H.264 encoder operates on a grid of 16x16 pixels called macroblocks. When the
 * **Performance Impact:** Medium (>1ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
+    * Must be on Windows 10/11 to use as effects filter.
     * Should be the first filter applied.
     * Must be applied before HUD elements (donations, subscriptions etc.)
-    * Must be on Windows 10/11 to use as effects filter.
 
 ### Settings
 * **Strength:** The strength determines the threshold between low and high detailed parts of the scene. A higher strength allows the filter to handle more significant blocking artifacts but may lead to unintentional blurring of less prominent scenery. 
