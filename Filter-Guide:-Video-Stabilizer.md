@@ -1,8 +1,10 @@
-#### An ultra-fast video stabilizer used to smooth out camera motions in real time.
+#### An ultra-fast video stabilizer used to smooth out video footage in real time.
 
-The video stabilizer analyses the change in video scenery to estimate the motion of the camera, before smoothing it by counter-moving each frame. The frame must be cropped for it to move around without introducing any visible gaps in the video, so some content will be lost around the edges. Additionally, proper stabilization requires that the video content is suitable for camera motion estimation. This is detailed in the **Best Practices** section. 
+The video stabilizer analyses the motion of video and smooths it out by counter-moving each frame. The frame must be cropped for it to move around without introducing any visible gaps in the video, so some content will be lost around the edges. Additionally, proper stabilization requires that the video content is suitable for camera motion estimation. This is detailed in the **FAQ** section. 
 
-**Demonstration Videos:** https://youtu.be/se3dSCvFdXc
+* **VR Demonstration**: https://youtu.be/NfL5KXUfUko
+* **IRL Demonstration**: https://youtu.be/se3dSCvFdXc
+* **Tech Demonstration**: https://youtu.be/z3ujzoVfejw
 
 ### Specifications
 * **Filter Type:** Hybrid video or effects filter
@@ -11,19 +13,29 @@ The video stabilizer analyses the change in video scenery to estimate the motion
     * Must have an OpenCL capable GPU.
     * Must be on Windows 10/11 to use as effects filter.
     * Must be applied before any HUD elements (donations, subscriptions etc.)
+    * **If used as an effects filter, you must manually delay audio to match the stabilized footage .**
 
 ### Settings
-* **Smoothing Radius**: How many past and future frames to consider when calculating the smoothed camera motion. Unfortunately time travel doesn't exist yet so we must settle for introducing a video delay proportional to the radius. Higher values generally lead to smoother motion that is less reactive to camera movements. 
+* **Smoothing Radius**: How many past and future frames to consider for stabilization. Unfortunately time travel doesn't exist yet, so we must settle for introducing a video delay proportional to the radius. Higher values generally lead to smoother motion that is less reactive to camera movements. 
 
-* **Stream Delay**: Displays the delay introduced to achieve the chosen smoothing radius. The delay scales with the frame rate, so switching from 60FPS to 30FPS will double the delay. 
+* **Stream Delay**: Displays the video delay introduced by the stabilizer. The delay scales with the frame rate, so switching from 60FPS to 30FPS will double the delay. If the stabilizer is being used as an effects filter, you will need to manually delay the audio of the source by this amount. This is detailed in the **FAQ** section under **Why is my audio out of sync?**.
 
-* **Crop**: The percentage crop to apply to the video. The crop provides a hard limit on how much a frame can move to perform stabilization. Choosing a crop requires compromising between how much video resolution is lost and how large of a camera movement can be stabilized.
+* **Crop**: The percentage crop to apply to the video. The crop provides a hard limit on how much a frame can move for stabilization. Choosing a crop requires compromising between how much video resolution is lost and how large of a camera movement can be stabilized.
 
 * **Motion Model**: The mathematical model used for camera motion estimation and smoothing. The choices are:
 
-    * **Homography**: Allows an unrestricted 8 degrees of freedom for accurately warping the frame. This should be used by default.
+    * **Dynamic**: Automatically chooses the motion model by making an educated guess on which one would be more suitable. This is not perfect, so you may want to consider experimenting with the other motion models to find which one is best for your type of content.
 
-    * **Affine**: Restricted to only 4 degrees of freedom. Slightly faster and produces more realistic results in some scenarios. However is inadequate for most video and camera set ups. Ideal for removing vibrations from a stationary camera.  
+    * **Affine**: Restricted to only move, scale and rotate the frame. It is slightly faster and produces more realistic results in some scenarios. However is inadequate for most video and camera set ups, leading to jittery stabilization. Ideal for removing vibrations from a stationary camera.
+
+    * **Homography**: Slower, but accurately moves and warps the frame as needed to achieve stabilization. This should be used by default.
+
+* **Suppression Mode**: Automatically suppresses (turns off) stabilization when the video content is considered unsuitable for stabilization. The choices are:
+    * **Off**: Always stabilizes, regardless of its quality.
+   
+    * **Strict**: Only stabilizes when there is at least a 90% consensus in the estimated camera motion. That is, the stabilization turns off any time the scenery is not optimal. This is the recommended option for IRL content, where the stream content is dynamic and sensitive to bad stabilization.
+
+    * **Relaxed**: Only stabilizes when there is at least a 30% consensus in the estimated camera motion. This is the recommended option for most game/VR content. 
 
 * **Disable Stabilization**: Deactivates stabilization while retaining the specified crop and video delay. Used for seamlessly enabling and disabling stabilization without distracting viewers with the sudden application of the crop or pausing the video to reach the delay. Also useful for comparing the video with/without stabilization. 
 
@@ -35,9 +47,18 @@ The video stabilizer analyses the change in video scenery to estimate the motion
 
     * **Tracking Markers**: Shows the tracking markers used for camera motion estimation. Looks cool and useful for debugging problems.
 
-### Best Practices
-Not all environments are suitable for stabilization. The filter will stabilize based on the scenery that is both detailed and takes up the most screen space on the video. You need to ensure that the landscape dominates the content of the video, otherwise the stabilization will not work as expected. The 'disable stabilization' setting exists so that stabilization may be seamlessly toggled on when the content is suitable and off when it isn't.
+### Frequently Asked Questions
+* **What video content is suitable for stabilization?**
+The stabilizer estimates the motion of the camera by analyzing the perceived motion that dominates each frame. For the camera to be stabilized, the landscape (which moves opposite to the camera) needs to be easily visible and must make up the large majority of the frame. Additionally, the range of depth within the frame should be fairly uniform. For example, if 50% of the content is very close to the camera while the rest is very far away. The stabilizer won't know whether to stabilize the nearby objects or the far away objects, which move faster relative to the camera. Suppression modes can help automatically disable stabilization when the video content is detected to be unsuitable. You may also use the 'disable stabilization' setting to manually stop stabilization when the content is unsuitable.
 
-Anything moving in synchrony with the camera will become unstable after the camera motion is smoothed. This means your head, hands and shadow may become shaky when stabilization is used with a shoulder-mounted camera. 
+* **How do I pick which crop to use?**
+The choice of crop depends on both your video resolution and the expected motion within the video. It is best chosen experimentally by running the stabilizer on old video content, and making a compromise between how large of a motion can be stabilized and how much resolution will be lost. At 1920x1080, a crop of around 3-4% is enough for removing most vibrations, while a larger crop of 8-12% may be necessary to handle aggressive swaying motions caused by walking or running. Motions which cannot be stabilized with the given crop will appear as sudden jerks in a previously smooth video.
 
-The crop setting should be chosen so that the stabilizer can handle most of the expected motion in the video while minimizing the amount of content that is lost. A crop of 4% is enough for removing most vibrations, while a larger crop of 8-12% may be necessary to handle swaying motions caused by walking. Motions which cannot be stabilized with the given crop will appear as sudden jerks in a previously smooth video.
+* **I'm using a shoulder mounted camera, why does my body become shaky?**
+When the camera is mounted on your shoulder, it is shaking in synchrony with your body movement. Meaning you are perceived to be stable relative to the camera, while the landscape is seen as being shaky. When stabilization is applied, the landscape is forced to become still by counter-moving it based on its perceived shake. You are assumed to be part of the landscape, so the counter-movement forces you to become shaky while the landscape becomes stable.
+
+* **Why does my stabilization look jittery or like jello?**
+Jittery stabilization is often the result of inappropriate use of the affine motion model; try forcing the stabilizer to use the homography motion model. The jello effect is caused by your camera's rolling shutter distortions, which become accentuated once stabilization is applied. This is best fixed at the source by configuring your camera to minimize rolling shutter distortions.
+
+* **Why is my audio out of sync?**
+If you are using the video stabilizer as an effect filter, you will need to manually delay your audio by the amount shown in the stream delay setting. One way of doing this is by adjusting the sync offset of the source via the Advanced Audio Properties screen. This can be accessed by clicking one of the cog buttons in the OBS Audio Mixer, then clicking the 'advanced audio properties' button.
