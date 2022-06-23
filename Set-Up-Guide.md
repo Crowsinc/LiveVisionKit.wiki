@@ -2,7 +2,11 @@
 
 **Please check out the filter guides and consider the following points for now:**
 
-* The LiveVisionKit video filters will not show up if your system does not support OpenCL. 
+* Some LiveVisionKit filters will not show up if your system does not support OpenCL. You can verify this by looking at the LiveVisionKit initialization message in the OBS logs.
+
+* Some LiveVisionKit effect filters will not show up on Linux, or if your Windows system does not support DirectX11-OpenCL interop. You can verify this by looking at the LiveVisionKit initialization message in the OBS logs.
+
+* Placing the LiveVisionKit filters directly after each other will substantially increase overall performance. 
 
 * The ideal filter order is:
     * Adaptive DeBlocker
@@ -13,4 +17,5 @@
 
 * When setting up the filters, it is up to you to monitor the OBS stats page and make sure the average frame render time stays below 16ms for 60FPS and 33ms for 30FPS to avoid skipping frames.
 
-* Placing the LiveVisionKit video filters directly after each other will substantially increase overall performance. 
+* If filter performance is inconsistent, ensure you are running OBS as an administrator and with a high process priority. You may also configure your GPU to prefer a maximum performance power management mode. However please consider the consequences of doing so, I am not responsible for your actions.
+
