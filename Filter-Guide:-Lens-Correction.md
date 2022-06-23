@@ -3,7 +3,7 @@
 Almost all camera lens contain some optical distortion that often leads to squishing or stretching of scenery near the center and edges of the frame. This filter aims to correct this distortion, resulting in more realistic video.
 
 ### Specifications
-* **Filter Type:** Video Filter
+* **Filter Type:** Hybrid video or effects filter
 * **Performance Impact:** Low (<1ms)
 * **Special Requirements:**
     * Must have an OpenCL capable GPU.
