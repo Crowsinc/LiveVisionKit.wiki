@@ -45,7 +45,7 @@ The video stabilizer analyses the motion of video and smooths it out by counter-
  
     * **Crop Rectangle**: Displays the specified crop region.
 
-    * **Tracking Markers**: Shows the tracking markers used for camera motion estimation. Looks cool and useful for debugging problems.
+    * **Tracking Markers**: Shows the tracking markers used for motion estimation. These will transition from green to red as stabilization is suppressed. 
 
 ### Frequently Asked Questions
 * **What video content is suitable for stabilization?**
