@@ -17,5 +17,5 @@
 
 * When setting up the filters, it is up to you to monitor the OBS stats page and make sure the average frame render time stays well below 16ms for 60FPS and 33ms for 30FPS to avoid skipping frames.
 
-* If filter performance is very inconsistent, ensure you are running OBS as an administrator with a high process priority. You may also want to configure your GPU to prefer a maximum performance power management mode for OBS. However please consider the consequences of doing so, I am not responsible for any damage you cause to your computer. 
+* If filter performance is very inconsistent, ensure you are running OBS as an administrator with a high process priority. You may also want to configure your GPU to prefer a maximum performance power management mode for OBS. However please consider the consequences of doing so, you are responsible for any damage you cause to your computer. 
 
