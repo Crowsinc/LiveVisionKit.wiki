@@ -5,10 +5,11 @@ The video stabilizer analyses the change in video scenery to estimate the motion
 **Demonstration Videos:** https://youtu.be/se3dSCvFdXc
 
 ### Specifications
-* **Filter Type:** Video Filter
+* **Filter Type:** Hybrid video or effects filter
 * **Performance Impact:** High (>3ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
+    * Must be on Windows 10/11 to use as effects filter.
     * Must be applied before any HUD elements (donations, subscriptions etc.)
 
 ### Settings
