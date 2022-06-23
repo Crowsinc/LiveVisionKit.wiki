@@ -3,7 +3,7 @@
 This tool uses a calibration pattern to facilitate the creation of calibration profiles for use in camera/lens specific filters, such as the [Lens Correction](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Lens-Correction) filter. Check out the **Instructions** section learn how to perform calibrations.
 
 ### Specifications
-* **Filter Type:** Video Filter
+* **Filter Type:** Hybrid video or effects filter
 * **Performance Impact:** N/A
 * **Special Requirements:**
     * Must have an OpenCL capable GPU.
