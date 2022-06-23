@@ -15,7 +15,7 @@
     * AMD FSR 1.0 Video Scaler
     * AMD FidelityFX Sharpening
 
-* When setting up the filters, it is up to you to monitor the OBS stats page and make sure the average frame render time stays below 16ms for 60FPS and 33ms for 30FPS to avoid skipping frames.
+* When setting up the filters, it is up to you to monitor the OBS stats page and make sure the average frame render time stays well below 16ms for 60FPS and 33ms for 30FPS to avoid skipping frames.
 
 * If filter performance is inconsistent, ensure you are running OBS as an administrator and with a high process priority. You may also configure your GPU to prefer a maximum performance power management mode. However please consider the consequences of doing so, I am not responsible for your actions.
 
