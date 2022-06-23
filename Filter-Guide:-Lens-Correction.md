@@ -9,6 +9,7 @@ Almost all camera lens contain some optical distortion that often leads to squis
     * Must have an OpenCL capable GPU.
     * Must perform camera calibration with the [Calibration Tool](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Calibration-Tool).
     * Must be applied before HUD elements (donations, subscriptions etc.)
+    * Must be on Windows 10/11 to use as effects filter.
 
 ### Settings
 * **Calibration Profile:** The calibration profile for the camera and lens combo in use, created with the [Calibration Tool](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Calibration-Tool).
