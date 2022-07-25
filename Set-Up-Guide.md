@@ -2,7 +2,7 @@
 
 **Please check out the filter guides and consider the following points for now:**
 
-* The LiveVisionKit hybrid video/effect filters will not show up if your system does not support OpenCL. You can verify this by looking at the LiveVisionKit initialization message in the OBS logs.
+* The LiveVisionKit video/effect filters will not show up if your system does not support OpenCL. You can verify this by looking at the LiveVisionKit initialization message in the OBS logs.
 
 * The LiveVisionKit hybrid video/effect filters will not show up as effect filters on Linux, or if your Windows system does not support DirectX11-OpenCL interop. You can verify this by looking at the LiveVisionKit initialization message in the OBS logs.
 
