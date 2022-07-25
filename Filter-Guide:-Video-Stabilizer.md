@@ -7,7 +7,7 @@ The video stabilizer analyses the motion of video and smooths it out by counter-
 * **Tech Demonstration**: https://youtu.be/z3ujzoVfejw
 
 ### Specifications
-* **Filter Type:** Hybrid video or effects filter
+* **Filter Type:** Video or effects filter
 * **Performance Impact:** High (>3ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
