@@ -33,7 +33,7 @@ The video stabilizer analyses the motion of video and smooths it out by counter-
 * **Suppression Mode**: Automatically suppresses (turns off) stabilization when the video content is considered unsuitable for stabilization. The choices are:
     * **Off**: Always stabilizes, regardless of its quality.
    
-    * **Strict**: Only stabilizes when there is at least a 90% consensus in the estimated camera motion. That is, the stabilization turns off any time the scenery is not optimal. This is the recommended option for IRL content, where the stream content is dynamic and sensitive to bad stabilization. It may also be suitable for first person games that focus on exploring a 3D world. 
+    * **Strict**: Only stabilizes when there is at least a 90% consensus in the estimated camera motion. That is, the stabilization turns off any time the scenery is not optimal and there is likely to be distortions. This is the recommended option for IRL content, where the stream content is dynamic and sensitive to bad stabilization. It may also be suitable for first person games that focus on exploring a 3D world. 
 
     * **Relaxed**: Only stabilizes when there is at least a 30% consensus in the estimated camera motion. This is the recommended option for most game/VR content. 
 
