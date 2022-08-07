@@ -1,4 +1,4 @@
-**A lightweight denoising filter purpose built to lessen H.264 blocking artifacts in IRL streams.**
+**A denoising filter purpose built to lessen light H.264 blocking artifacts in IRL streams.**
 
 An H.264 encoder operates on a grid of 16x16 pixels called macroblocks. When the bitrate is insufficient, their boundaries become visible and a distracting grid pattern (blocking artifact) appears on your stream. IRL backpacks make use of variable bitrate encoding which prioritizes the quality of complex parts of the scene, often resulting in blocking artifacts appearing in less detailed areas such as the sky. The adaptive deblocker is optimized for this case, where it lessens blocking artifacts while keeping all the detail in complex areas.
 
