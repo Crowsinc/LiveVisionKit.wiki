@@ -4,6 +4,7 @@ This filter uses AMD's FidelityFX Super Resolution 1.0 technology to provide a h
 
 ### Specifications
 * **Filter Type:** Effect Filter
+* **HDR Support:** Yes
 * **Performance Impact:** Low (<1ms)
 * **Special Requirements:** 
     * Should be applied before [AMD FidelityFX Sharpening](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FidelityFX-Sharpening).
