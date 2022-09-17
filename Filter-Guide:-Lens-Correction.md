@@ -4,6 +4,7 @@ Almost all camera lens contain some optical distortion that often leads to squis
 
 ### Specifications
 * **Filter Type:** Video or effects filter
+* **HDR Support:** No
 * **Performance Impact:** Low (<1ms)
 * **Special Requirements:**
     * Must have an OpenCL capable GPU.
