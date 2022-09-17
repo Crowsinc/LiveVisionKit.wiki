@@ -4,6 +4,7 @@ This filter uses AMD's FidelityFX CAS technology to sharpen blurry edges and giv
 
 ### Specifications
 * **Filter Type:** Effect Filter
+* **HDR Support:** Yes
 * **Performance Impact:** Low (<1ms)
 * **Special Requirements:** 
     * Should be applied after [AMD FSR 1.0 Video Scaler](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FSR-1.0-Video-Scaler).
