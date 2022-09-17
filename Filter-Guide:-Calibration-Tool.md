@@ -4,12 +4,12 @@ This tool uses a calibration pattern to facilitate the creation of calibration p
 
 ### Specifications
 * **Filter Type:** Video or effects filter
+* **HDR Support:** No
 * **Performance Impact:** N/A
 * **Special Requirements:**
     * Must have an OpenCL capable GPU.
-    * Must be on Windows 10/11 to use as effects filter.
-    * Should be used on raw, unaltered video from the desired camera and lens combo.
-    * You need a black and white printer for the calibration pattern.
+    * Should be used on raw, unaltered video from the desired camera and lens combination.
+    * You will need a black and white printer for the calibration pattern.
 
 ### Settings
 * **Profile Name:** The chosen name of the new or existing calibration profile which will be created or replaced.
