@@ -8,12 +8,13 @@ The video stabilizer analyses the motion of video and smooths it out by counter-
 
 ### Specifications
 * **Filter Type:** Video or effects filter
+* **HDR Support:** No
 * **Performance Impact:** High (>3ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
     * Must be on Windows 10/11 to use as effects filter.
     * Must be applied before any HUD elements (donations, subscriptions etc.)
-    * **If used as an effects filter, you must manually delay audio to match the stabilized footage .**
+    * **If used as an effects filter, you must manually delay audio to match the stabilized footage.**
 
 ### Settings
 * **Smoothing Radius**: How many past and future frames to consider for stabilization. Unfortunately time travel doesn't exist yet, so we must settle for introducing a video delay proportional to the radius. Higher values generally lead to smoother motion that is less reactive to camera movements. Consider setting this to its maximum value if the additional video delay doesn't bother you. 
