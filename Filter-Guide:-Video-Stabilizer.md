@@ -12,7 +12,6 @@ The video stabilizer analyses the motion of video and counter-moving each frame 
 * **Performance Impact:** High (>3ms)
 * **Special Requirements:** 
     * Must have an OpenCL capable GPU.
-    * Must be on Windows 10/11 to use as effects filter.
     * Must be applied before any HUD elements (donations, subscriptions etc.)
     * **If used as an effects filter, you must manually delay any video audio to match the stabilized footage.**
 
