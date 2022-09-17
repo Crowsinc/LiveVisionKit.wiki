@@ -7,7 +7,7 @@ This filter uses AMD's FidelityFX CAS technology to sharpen blurry edges and giv
 * **HDR Support:** Yes
 * **Performance Impact:** Low (<1ms)
 * **Special Requirements:** 
-    * Should be applied after [AMD FSR 1.0 Video Scaler](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FSR-1.0-Video-Scaler).
+    * Should be applied after [AMD FSR 1.0 Video Scaler](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-AMD-FSR-1.0-Video-Scaler) for best quality.
 
 ### Settings
 * **Sharpness**: The amount of adaptive sharpening to perform. Higher values lead to more sharpening.
