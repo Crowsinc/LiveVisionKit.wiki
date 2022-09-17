@@ -1,6 +1,6 @@
 #### An ultra-fast video stabilizer used to smooth out video footage in real time.
 
-The video stabilizer analyses the motion of video and smooths it out by counter-moving each frame. The frame must be cropped for it to move around without introducing any visible gaps in the video, so some content will be lost around the edges. Additionally, proper stabilization requires that the video content is suitable for camera motion estimation. This is detailed in the **FAQ** section. 
+The video stabilizer analyses the motion of video and counter-moving each frame to produce smooth camera motion. The frame must be cropped for it to move around without introducing any visible gaps in the video, so some content will be lost around the edges. Additionally, proper stabilization requires that the video content is suitable for camera motion estimation. This is detailed in the **FAQ** section. 
 
 * **VR Demonstration**: https://youtu.be/NfL5KXUfUko
 * **IRL Demonstration**: https://youtu.be/se3dSCvFdXc
