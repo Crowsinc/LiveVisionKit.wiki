@@ -1,6 +1,6 @@
 **Please note that you need a powerful OpenCL capable graphics card to use the video filters. Check out the [set up guide](https://github.com/Crowsinc/LiveVisionKit/wiki/Set-Up-Guide) for more information.**
 
-## Recommended System Requirements
+## Recommended Minimum System Requirements
 | Hardware    | Specification |
 | ----------- | ----------- |
 | CPU         | Intel 6th Gen Core i5, AMD Ryzen 3000 Series, or better |
