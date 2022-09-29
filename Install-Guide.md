@@ -3,11 +3,10 @@
 ## Recommended Minimum System Requirements
 | Hardware    | Specification |
 | ----------- | ----------- |
-| CPU*         | Intel 6th Gen Core i5, AMD Ryzen 3000 Series, or better |
+| CPU*         | Intel 6th Gen Core i5, AMD Ryzen 3000 Series, or better **(must support AVX)** |
 | RAM         | At least 8GB |
 | GPU         | Nvidia RTX 2060, AMD RX 5600XT, or better |
 | GPU VRAM    | At least 4GB |
-**CPU must support AVX to run LiveVisionKit**
 
 ## Windows 10/11
 1. Download and extract the latest Windows zip file from the [releases](https://github.com/Crowsinc/LiveVisionKit/releases) page. 
