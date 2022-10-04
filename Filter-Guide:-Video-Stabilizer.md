@@ -35,7 +35,7 @@ The video stabilizer analyses the motion of video and counter-moving each frame 
    
     * **Strict**: Only stabilizes when there is at least a 90% consensus in the estimated camera motion. That is, the stabilization turns off any time the scenery is not optimal and there is likely to be distortions. This is the recommended option for IRL content, where the stream content is dynamic and sensitive to bad stabilization. It may also be suitable for first person games that focus on exploring a 3D world. 
 
-    * **Relaxed**: Only stabilizes when there is at least a 30% consensus in the estimated camera motion. This is the recommended option for most game/VR content. 
+    * **Relaxed**: Only stabilizes when there is at least a 30% consensus in the estimated camera motion. This is the recommended option for most game/VR content that does not involve moving within a 3D world. 
 
 * **Disable Stabilization**: Deactivates stabilization while retaining the specified crop and video delay. Used for seamlessly enabling and disabling stabilization without distracting viewers with the sudden application of the crop or pausing the video to reach the delay. Also useful for comparing the video with/without stabilization. 
 
