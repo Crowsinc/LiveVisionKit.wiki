@@ -63,5 +63,5 @@ Jittery stabilization is often the result of inappropriate use of the affine mot
 * **Why is my audio out of sync?**
 If you are using the video stabilizer as an effect filter, you will need to manually delay your audio by the amount shown in the stream delay setting. One way of doing this is by adjusting the sync offset of the source via the Advanced Audio Properties screen. This can be accessed by clicking one of the cog buttons in the OBS Audio Mixer, then clicking the 'advanced audio properties' button.
 
-* **My video won't stabilize no matter what settings I use, what can I do?**
+* **My video won't stabilize or has distortions no matter what settings I use, what can I do?**
 If no combination of settings is able to produce a stabilized video, then your video likely cannot be stabilized by the LiveVisionKit stabilizer. You may want to try other existing stabilization solutions, or attempt to solve the problem at the source. This kind of stabilization isn't magic, there is currently no perfect solution and certainly not one that also runs at over 60FPS. 
