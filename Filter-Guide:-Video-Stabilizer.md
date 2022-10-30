@@ -31,7 +31,7 @@ The video stabilizer analyses the motion of video and counter-moving each frame 
     * **Homography**: Slower, but accurately moves and warps the frame as needed to achieve stabilization. This should be used by default.
 
 * **Suppression Mode**: Automatically suppresses (turns off) stabilization when the video content is considered unsuitable for stabilization. The choices are:
-    * **Off**: Always stabilizes, regardless of its quality.
+    * **Off**: Always attempts to stabilize, regardless of its quality.
    
     * **Strict**: Only stabilizes when there is at least a 90% consensus in the estimated camera motion. That is, the stabilization turns off any time the scenery is not optimal and there is likely to be distortions. This is the recommended option for IRL content, where the stream content is dynamic and sensitive to bad stabilization. It may also be suitable for first person games that focus on exploring a 3D world. 
 
