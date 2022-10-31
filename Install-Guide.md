@@ -1,9 +1,9 @@
-**Please note that you need a powerful OpenCL capable graphics card to use the video filters. Check out the [set up guide](https://github.com/Crowsinc/LiveVisionKit/wiki/Set-Up-Guide) for more information.**
+**Please note that you need a powerful OpenCL capable graphics card to run LiveVisionKit at 60FPS or over.**
 
 ## Recommended Minimum System Requirements
 | Hardware    | Specification |
 | ----------- | ----------- |
-| CPU*         | Intel 6th Gen Core i5, AMD Ryzen 3000 Series, or better **(must support AVX)** |
+| CPU         | Intel 6th Gen Core i5, AMD Ryzen 3000 Series, or better |
 | RAM         | At least 8GB |
 | GPU         | Nvidia RTX 2060, AMD RX 5600XT, or better |
 | GPU VRAM    | At least 4GB |
@@ -17,7 +17,7 @@
 
 ## Linux
 
-1. LiveVisionKit requires [OpenCV 4.5.5](https://github.com/opencv/opencv/releases/tag/4.5.5) with OpenCL support to be installed. This may be done by via your package manager or by [building and installing it from the source](https://docs.opencv.org/4.x/d0/d3d/tutorial_general_install.html) with the ``WITH_OPENCL`` flag turned on. Please check that you have installed the correct version by running ``opencv_version --opencl`` in the terminal. LiveVisionKit will run without OpenCL support, but you won't be able to use any of the more complicated filters. 
+1. LiveVisionKit requires [OpenCV 4.6.0](https://github.com/opencv/opencv/releases/tag/4.5.5) with OpenCL support to be installed. This may be done by via your package manager or by [building and installing it from the source](https://docs.opencv.org/4.x/d0/d3d/tutorial_general_install.html) with the `WITH_OPENCL` flag turned on. Please check that you have installed the correct version by running `opencv_version --opencl` in the terminal and checking that OpenCL is supported. For systems which support the `cl_khr_gl_sharing` OpenCL extension, building OpenCV with both OpenGL and OpenCL support may result in better performance. OpenGL support can be added via the `WITH_OPENGL` flag. 
 
 2. Download and extract the latest Linux zip file from the [releases](https://github.com/Crowsinc/LiveVisionKit/releases) page.
 
