@@ -14,3 +14,6 @@
 * [Adaptive De-Blocker](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Adaptive-DeBlocker)
 * [Lens Correction](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Lens-Correction)
 * [Calibration Tool](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Calibration-Tool)
+
+### Development
+* [Build Instructions](https://github.com/Crowsinc/LiveVisionKit/wiki/Build-Instructions)
