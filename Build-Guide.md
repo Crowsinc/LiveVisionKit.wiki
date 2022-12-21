@@ -18,12 +18,12 @@ cd obs-studio
 cmake --install .\build64\ --prefix .\build64\install\ --config RelWithDebInfo
 ```
 
-3. Clone the LiveVisionKit project and configure the CMake build using the options specified in the [CMake Options](#cmake-options) section. Example PowerShell commands are provided below for a typical build procedure. Make sure to substitute your own OpenCV and OBS-Studio paths. 
+3. Clone the LiveVisionKit project and configure the CMake build using the options specified in the [CMake Options](#cmake-options) section. Example PowerShell commands are provided below for a typical build procedure. Make sure to substitute your own OpenCV and OBS-Studio build paths. 
 ```
 git clone https://github.com/Crowsinc/LiveVisionKit.git
-cd .\LiveVisionKit\
+cd LiveVisionKit
 
-mkdir build; cd .\build\
+mkdir build; cd build
 cmake -D OPENCV_BUILD_PATH="<your opencv directory>/build" -D OBS_BUILD_PATH="<your obs-studio directory>/build64" -D OBS_PLUGIN_AUTO_INSTALL=ON ..
 ```
 
@@ -32,7 +32,27 @@ cmake -D OPENCV_BUILD_PATH="<your opencv directory>/build" -D OBS_BUILD_PATH="<y
 5. Run the `INSTALL` CMakeTarget to generate installation packages in `<build folder>/Install/Releases`. If the `OBS_AUTO_INSTALL` option is set, the built OBS plugin will be automatically installed to all configured locations. Note that not all install packages are generated on debug builds. 
 
 ### Linux (Generic)
-...
+1. Install the latest OpenCV package as provided by your package manager. Alternatively, you may build OpenCV yourself to get more control over its configuration options. Please ensure your build meets the [OpenCV Specifications](#opencv-specifications) outlined above.
+
+2. **If building the OBS-Studio plugin**: follow the automatic build [instructions](https://github.com/obsproject/obs-studio/wiki/Build-Instructions-For-Linux) for OBS-Studio, then install the compiled binaries to the build folder. Example terminal commands are provided below for a typical build procedure:
+```
+git clone --recursive https://github.com/obsproject/obs-studio.git
+cd obs-studio
+
+sudo ./CI/build-linux.sh
+cmake --install .\build\ --prefix .\build\install\ 
+```
+
+3. Clone the LiveVisionKit project and configure the CMake build using the options specified in the [CMake Options](#cmake-options) section. Example terminal commands are provided below for a typical build procedure. Make sure to substitute your own OBS-Studio build path. If you are using your own OpenCV build, you will also need to supply an OpenCV build path using `OPENCV_BUILD_PATH`. 
+```
+git clone https://github.com/Crowsinc/LiveVisionKit.git
+cd LiveVisionKit
+
+mkdir build && cd build
+cmake -D OBS_BUILD_PATH="<your obs-studio directory>/build" -D OBS_PLUGIN_AUTO_INSTALL=ON ..
+```
+
+4. Compile and install LiveVisionKit using the Makefile generated in the build folder: `make -j<n>`, and `sudo make install`. If the `OBS_AUTO_INSTALL` option is set, the built OBS plugin will be automatically installed to all configured locations. Note that not all install packages are generated on debug builds. 
 
 
 ## CMake Options
