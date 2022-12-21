@@ -51,18 +51,18 @@ cmake -D OPENCV_BUILD_PATH="<your opencv directory>/build" -D OBS_BUILD_PATH="<y
 
 ## OpenCV Specifications
 **Mandatory Options**:
-* BUILD_opencv_core
-* BUILD_opencv_calib3d
-* BUILD_opencv_features2d
-* BUILD_opencv_flann
-* BUILD_opencv_imgproc
-* BUILD_opencv_video
-* BUILD_opencv_videoio (**For Video Processor**)
-* BUILD_opencv_highgui (**For Video Processor**)
-* BUILD_opencv_world (**Windows only**)
-* WITH_OPENCL
+* `BUILD_opencv_core`
+* `BUILD_opencv_calib3d`
+* `BUILD_opencv_features2d`
+* `BUILD_opencv_flann`
+* `BUILD_opencv_imgproc`
+* `BUILD_opencv_video`
+* `BUILD_opencv_videoio `(**For Video Processor**)
+* `BUILD_opencv_highgui `(**For Video Processor**)
+* `BUILD_opencv_world `(**Windows only**)
+* `WITH_OPENCL`
 
 **Recommended Options**:
-* WITH_OPENGL (**For OBS Plugin, Linux only**)
-* WITH_DIRECTX (**For OBS Plugin, Windows only**)
-* WITH_OPENCL_D3D11_NV (**For OBS Plugin, Windows only**)
+* `WITH_OPENGL `(**For OBS Plugin, Linux only**)
+* `WITH_DIRECTX `(**For OBS Plugin, Windows only**)
+* `WITH_OPENCL_D3D11_NV `(**For OBS Plugin, Windows only**)
