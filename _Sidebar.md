@@ -16,4 +16,4 @@
 * [Calibration Tool](https://github.com/Crowsinc/LiveVisionKit/wiki/Filter-Guide:-Calibration-Tool)
 
 ### Development
-* [Build Instructions](https://github.com/Crowsinc/LiveVisionKit/wiki/Build-Instructions)
+* [Build Guide](https://github.com/Crowsinc/LiveVisionKit/wiki/Build-Guide)
