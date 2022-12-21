@@ -7,7 +7,7 @@ This page outlines instructions and options for compiling and installing LiveVis
 
 ## Build Instructions
 ### Windows
-1. Download the latest [OpenCV Windows binaries](https://github.com/opencv/opencv/releases) by using the self-extracting executable (e.g. opencv-4.6.0-vc14_vc15.exe). Alternatively, you may build OpenCV yourself to get more control over its configuration options. Please ensure your build meets the [OpenCV Specifications](#opencv-specification) outlined above.
+1. Download the latest [OpenCV Windows binaries](https://github.com/opencv/opencv/releases) by using the self-extracting executable (e.g. opencv-4.6.0-vc14_vc15.exe). Alternatively, you may build OpenCV yourself to get more control over its configuration options. Please ensure your build meets the [OpenCV Specifications](#opencv-specifications) outlined above.
 
 2. **If building the OBS-Studio plugin**: follow the automatic build [instructions](https://github.com/obsproject/obs-studio/wiki/build-instructions-for-windows) for OBS-Studio, then install the compiled binaries to the build folder. Example PowerShell commands are provided below for a typical build procedure:
 ```
