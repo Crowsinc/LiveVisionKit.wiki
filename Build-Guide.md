@@ -36,8 +36,18 @@ cmake -D OPENCV_BUILD_PATH="<your opencv directory>/build" -D OBS_BUILD_PATH="<y
 
 
 ## CMake Options
-* ...
-* ...
+**Mandatory**:
+* `OPENCV_BUILD_PATH`: The path to the OpenCV build folder (**Optional on Linux**)
+* `OBS_BUILD_PATH`: The path to the OBS-Studio build folder (**Only if `BUILD_OBS_PLUGIN` is set**)
+
+**Optional**:
+* `BUILD_OBS_PLUGIN`: If set, builds the OBS-Studio plugin.
+* `OBS_PLUGIN_AUTO_INSTALL`: If set, automatically installs the OBS-Studio plugin to the list of install paths provided by `OBS_PLUGIN_AUTO_INSTALL_PATHS`. 
+* `OBS_PLUGIN_AUTO_INSTALL_PATHS`: The list of paths to which the OBS-Studio plugin will be installed to if `OBS_PLUGIN_AUTO_INSTALL` is set.
+* `OBS_PLUGIN_SHOW_LOCALE_TAG`: If set, replaces all OBS-Studio plugin translations with their string identifier tags.  
+* `BUILD_VIDEO_PROCESSOR_CLT`: If set, builds the Video Processor command-line tool.
+* `DISABLE_CHECKS`: If set, disables all asserts and error checks during compilation.
+* `OPENCV_MODULES`: Specifies the desired OpenCV modules to link.
 
 ## OpenCV Specifications
 **Mandatory Options**:
@@ -49,10 +59,10 @@ cmake -D OPENCV_BUILD_PATH="<your opencv directory>/build" -D OBS_BUILD_PATH="<y
 * BUILD_opencv_video
 * BUILD_opencv_videoio (**For Video Processor**)
 * BUILD_opencv_highgui (**For Video Processor**)
-* BUILD_opencv_world (**Windows Only**)
+* BUILD_opencv_world (**Windows only**)
 * WITH_OPENCL
 
 **Recommended Options**:
-* WITH_OPENGL (**Linux Only, For OBS Plugin**)
-* WITH_DIRECTX (**Windows Only, For OBS Plugin**)
-* WITH_OPENCL_D3D11_NV (**Windows Only, For OBS Plugin**)
+* WITH_OPENGL (**For OBS Plugin, Linux only**)
+* WITH_DIRECTX (**For OBS Plugin, Windows only**)
+* WITH_OPENCL_D3D11_NV (**For OBS Plugin, Windows only**)
