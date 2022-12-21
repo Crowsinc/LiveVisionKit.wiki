@@ -1,9 +1,4 @@
-This page outlines instructions for compiling and installing LiveVisionKit using the provided CMake systems. Basic development and OS competency is assumed for all instructions, feel free to reach out for more information if required. 
-
-**Contents**
-1. [Windows Build Instructions](#windows)
-2. [Linux Generic Build Instructions](#linux-(generic))
-3. [CMake Options](#cmake-options)
+This page outlines instructions and available options for compiling and installing LiveVisionKit using the provided CMake systems. Basic development and CMake knowledge is assumed for all instructions, feel free to reach out for support if necessary. 
 
 ## Build Instructions
 ### Windows
