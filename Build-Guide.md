@@ -58,7 +58,7 @@ cmake -D OBS_BUILD_PATH="<your obs-studio directory>/build" -D OBS_PLUGIN_AUTO_I
 ## CMake Options
 **Mandatory**:
 * `OPENCV_BUILD_PATH`: The path to the OpenCV build folder (**Optional on Linux**)
-* `OBS_BUILD_PATH`: The path to the OBS-Studio build folder (**Only if `BUILD_OBS_PLUGIN` is set**)
+* `OBS_BUILD_PATH`: The path to the OBS-Studio build folder (**Only if** `BUILD_OBS_PLUGIN` **is set**)
 
 **Optional**:
 * `BUILD_OBS_PLUGIN`: If set, builds the OBS-Studio plugin.
