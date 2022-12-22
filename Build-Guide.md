@@ -52,7 +52,7 @@ mkdir build && cd build
 cmake -D OBS_BUILD_PATH="<your obs-studio directory>/build" -D OBS_PLUGIN_AUTO_INSTALL=ON ..
 ```
 
-4. Compile and install LiveVisionKit using the Makefile generated in the build folder: `make -j<n>`, and `sudo make install`. If the `OBS_AUTO_INSTALL` option is set, the built OBS plugin will be automatically installed to all configured locations. Note that not all install packages are generated on debug builds. 
+4. Compile and install LiveVisionKit using the Makefile generated in the build folder. This can be completed with `make -j<n>` (using n processors), and `sudo make install` respectively. If the `OBS_AUTO_INSTALL` option is set, the built OBS plugin will be automatically installed to all configured locations. Note that not all install packages are generated on debug builds. 
 
 
 ## CMake Options
