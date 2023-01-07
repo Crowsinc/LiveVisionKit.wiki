@@ -2,7 +2,7 @@ This page outlines instructions and options for compiling and installing LiveVis
 
 ## Requirements
 * CMake 3.21 or greater.
-* A modern C++ 20 compiler.
+* A modern C++ 20 compiler (GCC or MSVC).
 * Visual Studio 2019 (Windows Only)
 
 ## Build Instructions
