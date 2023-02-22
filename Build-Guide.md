@@ -40,7 +40,7 @@ git clone --recursive https://github.com/obsproject/obs-studio.git
 cd obs-studio
 
 sudo ./CI/build-linux.sh
-cmake --install .\build\ --prefix .\build\install\ 
+cmake --install ./build/ --prefix ./build/install/
 ```
 
 3. Clone the LiveVisionKit project and configure the CMake build using the options specified in the [CMake Options](#cmake-options) section. Example terminal commands are provided below for a typical build procedure. Make sure to substitute your own OBS-Studio build path. If you are using your own OpenCV build, you will also need to supply an OpenCV build path using `OPENCV_BUILD_PATH`. 
