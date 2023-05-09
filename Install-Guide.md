@@ -15,6 +15,9 @@
 
 3. LiveVisionKit is now installed and will be available on the next launch of OBS Studio.
 
+
+**NOTE:** If the library fails to load, you may need to install the latest [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). 
+
 ## Linux
 
 1. LiveVisionKit requires [OpenCV 4.7.0](https://github.com/opencv/opencv/releases/tag/4.7.0) with OpenCL support to be installed. This may be done by via your package manager or by [building and installing it from the source](https://docs.opencv.org/4.x/d0/d3d/tutorial_general_install.html) with the `WITH_OPENCL` flag turned on. Please check that you have installed the correct version by running `opencv_version --opencl` in the terminal and checking that OpenCL is supported. For systems which support the `cl_khr_gl_sharing` OpenCL extension, building OpenCV with both OpenGL and OpenCL support may result in better performance. OpenGL support can be added via the `WITH_OPENGL` and `WITH_QT` flags. 
