@@ -1,4 +1,4 @@
-**A camera lens correcting filter for removing lens distortion.**
+**A correction filter for removing camera lens distortion.**
 
 Almost all camera lens contain some optical distortion that often leads to squishing or stretching of scenery near the center and edges of the frame. This filter aims to correct this distortion, resulting in more realistic video.
 
