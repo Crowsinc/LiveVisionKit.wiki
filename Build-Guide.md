@@ -13,7 +13,7 @@ Clone the LiveVisionKit project and head to the Scripts folder. Run the `build_w
  * `-plugin`: If set, builds OBS-Studio plugin.
  * `-editor`: If set, builds the Video Editor command-line tool.
  * `-install`: If set, automatically installs the OBS-Studio plugin to the default OBS-Studio install location. 
- * `-config`: The desired CMake configuration to use when building LVK and its dependencies (defaults to `Release`).
+ * `-config`: Specifies the desired CMake configuration to use when building LVK and its dependencies (defaults to `Release`).
 
 An example of the required PowerShell commands is shown below:
 ```
@@ -65,7 +65,7 @@ Clone the LiveVisionKit project and head to the Scripts folder. Run the `build_d
  * `-p`: If set, builds OBS-Studio plugin.
  * `-e`: If set, builds the Video Editor command-line tool.
  * `-i`: If set, automatically installs the OBS-Studio plugin to the default OBS-Studio install location. 
- * `-c`: The desired CMake configuration to use when building LVK and its dependencies (defaults to `Release`).
+ * `-c`: Specifies the desired CMake configuration to use when building LVK and its dependencies (defaults to `Release`).
 
 An example of the required terminal commands is shown below:
 ```
