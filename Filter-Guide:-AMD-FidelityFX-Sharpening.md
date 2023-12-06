@@ -13,4 +13,4 @@ This filter uses AMD's FidelityFX CAS technology to sharpen blurry edges and giv
 * **Sharpness**: The amount of adaptive sharpening to perform. Higher values lead to more sharpening.
 
 ### Best Practices
-AMD FidelityFX CAS only sharpens parts of the image which actually need it, so you can safely leave the sharpness somewhere between 0.8-1.0 for all video content.
+AMD FidelityFX CAS prioritizes sharpening the parts of the image that actually need it, so you can safely leave the sharpness somewhere between 0.8-1.0 for all video content.
