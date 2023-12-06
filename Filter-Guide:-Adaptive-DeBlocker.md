@@ -22,4 +22,4 @@ An H.264 encoder operates on a grid of 16x16 pixels called macroblocks. When the
     * **Deblocking Selection:** The low detail regions selected for deblocking. This lets you observe how the choice of strength affects your stream. 
 
 ### Best Practices
-The strength setting should be set to the highest value that doesn't cause undesired blurring or detail loss across the expected scenery of the stream. The default setting of 3 makes a good compromise between de-blocking performance and minimization of blurring. Some people may find that their skin is classified as low detail by the filter. This can lead to a small skin beautification effect which may not be desirable.   
+The strength setting should be set to the highest value that doesn't cause undesired blurring or detail loss across the expected scenery of the stream. The default setting of 3 makes a good compromise between de-blocking performance and minimization of blurring. Some people may find that their skin is classified as low detail by the filter. This can lead to a small skin beautification effect that may not be desirable.   
