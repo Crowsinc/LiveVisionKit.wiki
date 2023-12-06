@@ -20,7 +20,7 @@ This filter uses AMD's FidelityFX Super Resolution 1.0 technology to provide a h
 
 * **Maintain Aspect Ratio**: Performs scaling while maintaining the aspect ratio of the source to avoid distortions. The output may be smaller than the given output size when there is a mismatched aspect ratio. 
 
-* **Crop:** Crops the source using the cropping parameters listed below. The crop is applied to the original source _before_ scaling, so the crop will be the same regardless of the output size. No cropping is performed if the crop would result in no output.
+* **Crop:** Crops the source using the cropping parameters listed below. The crop is applied to the original source _before_ scaling, so the crop will remain the same regardless of the chosen output size. No cropping is performed if the crop would result in no output.
     * **Top**: The amount to crop from the top edge of the source.
     * **Bottom**: The amount to crop from the bottom edge of the source.
     * **Left**: The amount to crop from the left edge of the source.
