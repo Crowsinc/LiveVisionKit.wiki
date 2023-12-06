@@ -12,6 +12,8 @@ This filter uses AMD's FidelityFX Super Resolution 1.0 technology to provide a h
 
 ### Settings
 * **Output Size**: The desired output size after scaling. This can be specified in a few ways:
+    * `Original Size`: Maintain the original size, applying only the crop settings. 
+    * `Canvas Size`: Scale the source to the output size of the video/stream. 
     * `WxH`: Directly specify the width (W) and height (H) of the output resolution.
     * `WxHxM`: Specify a resolution via its width (W) and height (H), then scale it by a multiplication (M) factor. For example "1280x720x1.5" is equivalent to an output size of 1920x1080.
     * `xM` or `Mx`: Scale the original size by a multiplication (M) factor.
