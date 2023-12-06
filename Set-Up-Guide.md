@@ -6,7 +6,7 @@
 
 * Most LiveVisionKit filters do not support HDR and will immediately disable themselves when presented with such content. These filters will need to be manually re-enabled while outside of HDR video. 
 
-* With the exception of the `AMD FSR 1.0` and `AMD FidelityFX Sharpening` filters - placing the LiveVisionKit filters directly after each other in a source will substantially increase overall performance. 
+* With the exception of the `AMD FSR 1.0 Video Scaler` and `AMD FidelityFX Sharpening` filters - placing the LiveVisionKit filters directly after each other in a source will substantially increase overall performance. 
 
 * The ideal filter order is:
     * Adaptive DeBlocker
