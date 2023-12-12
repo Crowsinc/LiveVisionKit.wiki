@@ -121,6 +121,7 @@ cmake -D OBS_BUILD_PATH="<your obs-studio directory>/build" -D OBS_PLUGIN_AUTO_I
 * `OBS_PLUGIN_AUTO_INSTALL`: If set, automatically installs the OBS-Studio plugin to the list of install paths provided by `OBS_PLUGIN_AUTO_INSTALL_PATHS`. 
 * `OBS_PLUGIN_AUTO_INSTALL_PATHS`: The list of paths to which the OBS-Studio plugin will be installed to if `OBS_PLUGIN_AUTO_INSTALL` is set.
 * `OBS_PLUGIN_SHOW_LOCALE_TAG`: If set, replaces all OBS-Studio plugin translations with their string identifier tags.  
+* `OBS_PLUGIN_PRINT_SETTINGS`: If set, all LVK filters will print their configured settings if updated by the user.   
 * `DISABLE_CHECKS`: If set, disables all asserts and error checks during compilation.
 * `OPENCV_MODULES`: Specifies the desired OpenCV modules to link.
 
