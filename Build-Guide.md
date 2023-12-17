@@ -122,7 +122,7 @@ cmake -D OBS_BUILD_PATH="<your obs-studio directory>/build" -D OBS_PLUGIN_AUTO_I
 * `OBS_PLUGIN_AUTO_INSTALL_PATHS`: The list of paths to which the OBS-Studio plugin will be installed to if `OBS_PLUGIN_AUTO_INSTALL` is set.
 * `OBS_PLUGIN_SHOW_LOCALE_TAG`: If set, replaces all OBS-Studio plugin translations with their string identifier tags.  
 * `OBS_PLUGIN_PRINT_SETTINGS`: If set, all LVK filters will print their configured settings if updated by the user.   
-* `OBS_PLUGIN_FAST_DMA`: If set, enables the experimental use of faster DMA operations with OpenGL. **Linux Only** 
+* `OBS_PLUGIN_FAST_DMA`: If set, enables the experimental use of faster DMA operations with OpenGL. (**Linux Only**) 
 * `DISABLE_CHECKS`: If set, disables all asserts and error checks during compilation.
 * `OPENCV_MODULES`: Specifies the desired OpenCV modules to link.
 
