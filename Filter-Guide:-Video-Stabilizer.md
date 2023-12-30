@@ -16,7 +16,7 @@ The video stabilizer analyses the motion of video and moves each frame to produc
     * **If used as an effects filter, you must manually delay any audio to match the stabilized footage.**
 
 ### Settings
-* **Smoothing Radius**: How many past and future frames to consider for stabilization. Unfortunately time travel doesn't exist yet, so we must settle for introducing a video delay proportional to the radius. Higher values generally lead to smoother motion that is less reactive to camera movements. Consider setting this to its maximum value if the additional video delay doesn't bother you. 
+* **Smoothing Radius**: How many past and future frames to consider for stabilization. Unfortunately time travel doesn't exist yet, so we must settle for introducing a video delay proportional to the radius. Higher values generally lead to smoother motion that is less reactive to camera movements.
 
 * **Stream Delay**: Displays the video delay introduced by the stabilizer. The delay scales with the frame rate, so switching from 60FPS to 30FPS will double the delay. If the stabilizer is being used as an effects filter, you will need to manually delay the audio of the source by this amount. This is detailed in the **FAQ** section under **Why is my audio out of sync?**.
 
