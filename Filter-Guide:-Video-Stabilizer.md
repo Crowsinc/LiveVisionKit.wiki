@@ -28,9 +28,10 @@ The video stabilizer analyses the motion of video and moves each frame to produc
 
 * **Quality Assurance**: Previously known as `Suppression Mode`, this setting controls whether the stabilizer should automatically turn off stabilization for frames where the video content is considered unsuitable for stabilization. The choices are:
 
-    * **Relaxed**: Only stabilizes above a predicted stabilization quality of 20%. This is the recommended option for most game/VR content that does not involve moving within a 3D world. 
+    * **Strict**: Only stabilizes above a predicted stabilization quality of 95%. This is the recommended option for IRL content, where the stream content is dynamic and sensitive to bad stabilization. It may also be suitable for first person games that focus on exploring a 3D world. 
 
-    * **Strict**: Only stabilizes above a predicted stabilization quality of 80%. This is the recommended option for IRL content, where the stream content is dynamic and sensitive to bad stabilization. It may also be suitable for first person games that focus on exploring a 3D world. 
+    * **Relaxed**: Only stabilizes above a predicted stabilization quality of 40%. This is the recommended option for most game/VR content that does not involve moving within a 3D world. 
+
 
 
 * **Independent X/Y Crop**: If enabled, the `Crop X` and `Crop Y` sliders can be used to apply independent crop values to the width and height of the frame respectively. Otherwise, the `Crop X` value is used for both.
